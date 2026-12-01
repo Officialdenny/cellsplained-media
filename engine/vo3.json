@@ -1,0 +1,179 @@
+{
+ "sr": 24000,
+ "total": 66.19429166666667,
+ "lines": [
+  {
+   "text": "Your mum lied to you. Cracking your knuckles doesn't give you arthritis, and one doctor spent sixty years proving it. So what is that sound?",
+   "start": 0.0,
+   "sents": [
+    {
+     "text": "Your mum lied to you.",
+     "start": 0.08,
+     "dur": 1.51
+    },
+    {
+     "text": "Cracking your knuckles doesn't give you arthritis, and one doctor spent sixty years proving it.",
+     "start": 2.05,
+     "dur": 5.24
+    },
+    {
+     "text": "So what is that sound?",
+     "start": 7.91,
+     "dur": 1.5500000000000007
+    }
+   ],
+   "dur": 9.38
+  },
+  {
+   "text": "Okay, so every knuckle sits in this tiny capsule, filled with a slippery liquid called synovial fluid.",
+   "start": 9.97,
+   "sents": [
+    {
+     "text": "Okay, so every knuckle sits in this tiny capsule, filled with a slippery liquid called synovial fluid.",
+     "start": 9.97,
+     "dur": 5.77
+    }
+   ],
+   "dur": 5.77
+  },
+  {
+   "text": "And that fluid's got gas dissolved in it. Carbon dioxide, nitrogen, just floating around, minding their own business.",
+   "start": 16.3,
+   "sents": [
+    {
+     "text": "And that fluid's got gas dissolved in it.",
+     "start": 16.3,
+     "dur": 1.7800000000000011
+    },
+    {
+     "text": "Carbon dioxide, nitrogen, just floating around, minding their own business.",
+     "start": 18.43,
+     "dur": 4.170000000000002
+    }
+   ],
+   "dur": 6.300000000000001
+  },
+  {
+   "text": "Now, when you pull or bend the joint, the space inside gets bigger. The pressure drops, and that gas can't stay dissolved anymore.",
+   "start": 23.12,
+   "sents": [
+    {
+     "text": "Now, when you pull or bend the joint, the space inside gets bigger.",
+     "start": 23.12,
+     "dur": 3.84
+    },
+    {
+     "text": "The pressure drops, and that gas can't stay dissolved anymore.",
+     "start": 27.42,
+     "dur": 3.0299999999999976
+    }
+   ],
+   "dur": 7.329999999999998
+  },
+  {
+   "text": "So in a split second, it rushes out and forms a bubble. And that? That's the crack you hear.",
+   "start": 30.89,
+   "sents": [
+    {
+     "text": "So in a split second, it rushes out and forms a bubble.",
+     "start": 30.89,
+     "dur": 3.039999999999999
+    },
+    {
+     "text": "And that?",
+     "start": 34.4,
+     "dur": 0.35999999999999943
+    },
+    {
+     "text": "That's the crack you hear.",
+     "start": 35.17,
+     "dur": 1.0399999999999991
+    }
+   ],
+   "dur": 5.32
+  },
+  {
+   "text": "And this isn't a guess. Back in 2015, scientists put someone's finger in an MRI scanner, and pulled it. The bubble showed up at the exact moment of the crack.",
+   "start": 36.72,
+   "sents": [
+    {
+     "text": "And this isn't a guess.",
+     "start": 36.72,
+     "dur": 1.1300000000000026
+    },
+    {
+     "text": "Back in 2015, scientists put someone's finger in an MRI scanner, and pulled it.",
+     "start": 38.2,
+     "dur": 4.609999999999999
+    },
+    {
+     "text": "The bubble showed up at the exact moment of the crack.",
+     "start": 43.300000000000004,
+     "dur": 2.519999999999996
+    }
+   ],
+   "dur": 9.100000000000001
+  },
+  {
+   "text": "It's also why you can't crack the same knuckle again straight away. The gas needs about twenty minutes to dissolve back in.",
+   "start": 46.39,
+   "sents": [
+    {
+     "text": "It's also why you can't crack the same knuckle again straight away.",
+     "start": 46.39,
+     "dur": 2.8599999999999994
+    },
+    {
+     "text": "The gas needs about twenty minutes to dissolve back in.",
+     "start": 49.7,
+     "dur": 2.559999999999995
+    }
+   ],
+   "dur": 5.869999999999997
+  },
+  {
+   "text": "Oh, and that doctor? He cracked the knuckles on just his left hand, for over sixty years. In the end, neither hand had arthritis.",
+   "start": 52.77,
+   "sents": [
+    {
+     "text": "Oh, and that doctor?",
+     "start": 52.77,
+     "dur": 1.0799999999999983
+    },
+    {
+     "text": "He cracked the knuckles on just his left hand, for over sixty years.",
+     "start": 54.29,
+     "dur": 4.090000000000003
+    },
+    {
+     "text": "In the end, neither hand had arthritis.",
+     "start": 58.89,
+     "dur": 2.0900000000000034
+    }
+   ],
+   "dur": 8.21
+  },
+  {
+   "text": "So go on, try that same knuckle again. Bet it won't crack. Let me know in the comments.",
+   "start": 61.410000000000004,
+   "sents": [
+    {
+     "text": "So go on, try that same knuckle again.",
+     "start": 61.410000000000004,
+     "dur": 2.009999999999998
+    },
+    {
+     "text": "Bet it won't crack.",
+     "start": 63.77,
+     "dur": 0.8599999999999923
+    },
+    {
+     "text": "Let me know in the comments.",
+     "start": 65.02,
+     "dur": 1.0
+    }
+   ],
+   "dur": 4.609999999999992
+  }
+ ]
+}
