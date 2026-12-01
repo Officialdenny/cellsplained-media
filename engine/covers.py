@@ -1,0 +1,62 @@
+"""Cover images for Cellsplained shorts.
+python3 covers.py            -> covers/cover_<id>.png (1080x1920) for every entry in COVERS
+Everything important sits inside y 300-1600 so it survives Instagram's 3:4 grid crop (y 240-1680)
+and TikTok/Shorts overlays."""
+import math, os, cairo
+import story as S
+import story_base as B
+from story_base import W, H, glow_circle, rrect, stext, font
+
+YEL, WHITE, TEAL, PINK = S.YEL, S.WHITE, S.TEAL, S.PINK
+
+# id: (line1, line2 (highlighted), character spec, mood, kicker)
+COVERS = {
+    "02_Breathe_Out_Fat": ("WHERE DOES", "FAT GO?", {"kind": "fat"}, "happy", "YOU BREATHE IT OUT"),
+    "03_wrinkly_fingers": ("WHY DO FINGERS", "GO WRINKLY?", {"kind": "hand", "wrinkly": 1}, "shock", "IT'S ON PURPOSE"),
+    "04_goosebumps": ("WHY DO WE GET", "GOOSEBUMPS?", {"kind": "blob", "color": "yellow"}, "shock", "BLAME YOUR ANCESTORS"),
+    "05_onions_cry": ("WHY DO ONIONS", "MAKE YOU CRY?", {"kind": "onion"}, "shock", "IT'S A CHEMICAL ATTACK"),
+    "06_brain_freeze": ("WHAT IS", "BRAIN FREEZE?", {"kind": "icecream"}, "shock", "YOUR BRAIN ISN'T FROZEN"),
+    "07_voice_recording": ("WHY DOES YOUR VOICE", "SOUND WEIRD?", {"kind": "ear"}, "shock", "ON RECORDINGS"),
+    "08_stomach_growl": ("WHY DOES YOUR", "STOMACH GROWL?", {"kind": "stomach"}, "shock", "IT'S A CLEANING CYCLE"),
+}
+
+
+def rays(cr, x, y, n, r0, r1, c, a):
+    for k in range(n):
+        th = 2 * math.pi * k / n
+        cr.move_to(x + r0 * math.cos(th - .07), y + r0 * math.sin(th - .07))
+        cr.line_to(x + r1 * math.cos(th), y + r1 * math.sin(th))
+        cr.line_to(x + r0 * math.cos(th + .07), y + r0 * math.sin(th + .07))
+        cr.close_path()
+    cr.set_source_rgba(*c, a); cr.fill()
+
+
+def cover(cid, out):
+    l1, l2, ch, mood, kick = COVERS[cid]
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); cr = cairo.Context(surf)
+    B.background(cr, 4.0)
+    cx, cy = W / 2, 1200
+    rays(cr, cx, cy, 18, 200, 900, YEL, .07)
+    glow_circle(cr, cx, cy, 420, YEL, .18)
+    S.character(cr, ch, cx, cy + (45 if ch.get("kind") == "onion" else 0), 225, 1.3, mood)
+    # brand tag
+    txt = "@cellsplained"; font(cr, 38, True); tw = cr.text_extents(txt).x_advance
+    w = tw + 88; x0 = (W - w) / 2; y0 = 300
+    rrect(cr, x0, y0, w, 64, 32); cr.set_source_rgba(0, 0, 0, .45); cr.fill()
+    cr.new_path(); cr.arc(x0 + 34, y0 + 32, 11, 0, 2 * math.pi); cr.set_source_rgb(*TEAL); cr.fill()
+    stext(cr, txt, x0 + 56, y0 + 45, 38, WHITE, sw=0, align="l")
+    # headline
+    S.big_text(cr, l1, W / 2, 520, 92, WHITE, rot=-0.02, maxw=960)
+    S.big_text(cr, l2, W / 2, 680, 132, YEL, rot=-0.04, maxw=980)
+    # kicker sticker
+    font(cr, 50, True); kw = cr.text_extents(kick).x_advance + 90
+    cr.save(); cr.translate(W / 2, 1585); cr.rotate(0.03)
+    rrect(cr, -kw / 2, -55, kw, 110, 55); cr.set_source_rgb(*PINK); cr.fill()
+    stext(cr, kick, 0, 18, 50, WHITE, sw=0); cr.restore()
+    surf.write_to_png(out)
+
+
+if __name__ == "__main__":
+    os.makedirs("covers", exist_ok=True)
+    for cid in COVERS:
+        cover(cid, f"covers/cover_{cid}.png"); print("cover", cid)
