@@ -18,6 +18,14 @@ COVERS = {
     "06_brain_freeze": ("WHAT IS", "BRAIN FREEZE?", {"kind": "icecream"}, "shock", "YOUR BRAIN ISN'T FROZEN"),
     "07_voice_recording": ("WHY DOES YOUR VOICE", "SOUND WEIRD?", {"kind": "ear"}, "shock", "ON RECORDINGS"),
     "08_stomach_growl": ("WHY DOES YOUR", "STOMACH GROWL?", {"kind": "stomach"}, "shock", "IT'S A CLEANING CYCLE"),
+    "09_cant_tickle": ("WHY CAN'T YOU", "TICKLE YOURSELF?", {"kind": "hand"}, "shock", "BLAME YOUR BRAIN"),
+    "10_taller_morning": ("YOU'RE TALLER", "IN THE MORNING", {"kind": "blob", "color": "teal"}, "shock", "BY UP TO 2 CM"),
+    "11_sun_sneeze": ("WHY DOES THE SUN", "MAKE YOU SNEEZE?", {"kind": "blob", "color": "yellow"}, "shock", "1 IN 4 PEOPLE DO"),
+    "12_nasal_cycle": ("YOU BREATHE THROUGH", "ONE NOSTRIL", {"kind": "blob", "color": "pink"}, "shock", "TRY IT RIGHT NOW"),
+    "13_stomach_acid": ("WHY DOESN'T YOUR STOMACH", "DIGEST ITSELF?", {"kind": "stomach"}, "shock", "IT HAS A SLIME SHIELD"),
+    "14_pins_needles": ("WHAT ARE", "PINS & NEEDLES?", {"kind": "blob", "color": "orange"}, "shock", "YOUR LEG ISN'T ASLEEP"),
+    "15_bones_rebuild": ("YOUR BONES ARE", "REBUILDING NOW", {"kind": "blob", "color": "white"}, "shock", "10% EVERY YEAR"),
+    "16_eye_twitch": ("WHY DOES YOUR", "EYE TWITCH?", {"kind": "blob", "color": "teal"}, "worried", "DON'T PANIC"),
 }
 
 
@@ -58,5 +66,6 @@ def cover(cid, out):
 
 if __name__ == "__main__":
     os.makedirs("covers", exist_ok=True)
-    for cid in COVERS:
+    import sys
+    for cid in (sys.argv[1:] or COVERS):
         cover(cid, f"covers/cover_{cid}.png"); print("cover", cid)
