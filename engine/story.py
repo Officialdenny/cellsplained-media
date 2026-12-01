@@ -570,10 +570,26 @@ def captions(cr, i, t, caps):
                 stext(cr, w, x, y, size, YEL if wt_ <= t < we else WHITE, (0, 0, 0), 16, align="l"); x += wd + sp
             cr.restore(); break
 
-def hud(cr):
-    rrect(cr, 60, 120, 352, 64, 32); cr.set_source_rgba(0, 0, 0, .45); cr.fill()
-    cr.new_path(); cr.arc(100, 152, 14, 0, 2 * math.pi); cr.set_source_rgb(*TEAL); cr.fill()
-    stext(cr, "CELLSPLAINED", 126, 166, 32, WHITE, sw=0, align="l")
+def hud(cr, sc=None, t=0):
+    # brand tag: top-centre, below every app's top UI (TikTok tabs/LIVE, Reels header) and above titles.
+    # In the outro it grows into a teal FOLLOW button.
+    k = 0.0
+    if sc is not None and type(sc).__name__ == "outro_loop":
+        tp = sc.g("prompt", 99) + .35
+        if tp < t <= sc.tl: k = clamp((t - tp) / .3, 0, 1)
+    if k <= 0:
+        txt = "@cellsplained"; font(cr, 34, True); tw = cr.text_extents(txt).x_advance
+        w = tw + 80; x0 = (W - w) / 2; y0 = 258
+        rrect(cr, x0, y0, w, 58, 29); cr.set_source_rgba(0, 0, 0, .40); cr.fill()
+        cr.new_path(); cr.arc(x0 + 32, y0 + 29, 10, 0, 2 * math.pi); cr.set_source_rgba(*TEAL, .95); cr.fill()
+        stext(cr, txt, x0 + 52, y0 + 41, 34, WHITE, sw=0, align="l", alpha=.88)
+        return
+    s = back(k); bob = 4 * math.sin(t * 7)
+    ft = "FOLLOW @cellsplained"; cr.save(); cr.translate(W / 2, 290 + bob); cr.scale(s, s)
+    font(cr, 44); fw = cr.text_extents(ft).x_advance + 84
+    rrect(cr, -fw / 2, -42, fw, 84, 42); cr.set_source_rgb(*TEAL); cr.fill()
+    stext(cr, ft, 0, 15, 44, (0.02, 0.05, 0.1), sw=0); cr.restore()
+
 
 def render_scene(i, preview=None):
     start, d = B.scene_bounds(i); sc = SC[i]; sc.prepare(d); keys, hits = sc.cam(d); caps = cap_chunks(i)
@@ -581,7 +597,7 @@ def render_scene(i, preview=None):
     def draw(t, f):
         background(cr, start + t)
         cr.save(); apply_cam(cr, t, keys, hits); sc.w(cr, t); cr.restore()
-        sc.s(cr, t); sc.common_s(cr, t); hud(cr); captions(cr, i, t, caps)
+        sc.s(cr, t); sc.common_s(cr, t); hud(cr, sc, t); captions(cr, i, t, caps)
         cr.set_operator(cairo.OPERATOR_SOFT_LIGHT); cr.set_source_surface(GRAIN[f // 2 % 4][0]); cr.paint_with_alpha(.08)
         cr.set_operator(cairo.OPERATOR_OVER)
         g = cairo.RadialGradient(W / 2, H / 2, 600, W / 2, H / 2, 1250); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, .45)

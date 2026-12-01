@@ -449,7 +449,7 @@ class S1:
         stamp(cr, "WHERE DOES FAT GO?", W / 2, 420, t, 0.1, 86, WHITE, -0.03)
         if t > self.th:
             a = win(t, self.th, .3)
-            stext(cr, "150 experts asked", W / 2, 330, 44, MUTE, sw=0, alpha=a, bold=False)
+            stext(cr, "150 experts asked", W / 2, 520, 44, MUTE, sw=0, alpha=a, bold=False)
         if t > self.te + .3:
             stamp(cr, "MOST COMMON ANSWER", W / 2, 1420, t, self.te + .3, 54, YEL, 0.03)
         stext(cr, "Meerman & Brown, BMJ (2014)", W / 2, 1830, 30, MUTE, sw=0, alpha=win(t, .3, .4), bold=False)
@@ -552,9 +552,9 @@ class S5:
         if t > self.tp:
             pct = int(84 * eio((t - self.tp) / 1.0))
             k = back((t - self.tp) / .3)
-            cr.save(); cr.translate(W / 2, 470); cr.scale(k, k)
+            cr.save(); cr.translate(W / 2, 520); cr.scale(k, k)
             stext(cr, f"{pct}%", 0, 50, 220, YEL, sw=28); cr.restore()
-            stext(cr, "breathed out as CO2", W / 2, 640, 50, WHITE, sw=10, alpha=win(t, self.tp + .5, .3))
+            stext(cr, "breathed out as CO2", W / 2, 690, 50, WHITE, sw=10, alpha=win(t, self.tp + .5, .3))
         stext(cr, "Meerman & Brown, BMJ (2014)", W / 2, 1830, 30, MUTE, sw=0, alpha=win(t, .3, .4), bold=False)
 
 class S6:
@@ -711,9 +711,12 @@ def captions(cr, i, t):
             break
 
 def hud(cr):
-    rrect(cr, 60, 120, 352, 64, 32); cr.set_source_rgba(0, 0, 0, .45); cr.fill()
-    cr.new_path(); cr.arc(100, 152, 14, 0, 2 * math.pi); cr.set_source_rgb(*TEAL); cr.fill()
-    stext(cr, "CELLSPLAINED", 126, 166, 32, WHITE, sw=0, align="l")
+    txt = "@cellsplained"; font(cr, 34, True); tw = cr.text_extents(txt).x_advance
+    w = tw + 80; x0 = (W - w) / 2; y0 = 258
+    rrect(cr, x0, y0, w, 58, 29); cr.set_source_rgba(0, 0, 0, .40); cr.fill()
+    cr.new_path(); cr.arc(x0 + 32, y0 + 29, 10, 0, 2 * math.pi); cr.set_source_rgba(*TEAL, .95); cr.fill()
+    stext(cr, txt, x0 + 52, y0 + 41, 34, WHITE, sw=0, align="l", alpha=.88)
+
 
 def render_scene(i, preview=None):
     start, d = scene_bounds(i)

@@ -568,9 +568,12 @@ def captions(cr, i, t):
             break
 
 def hud(cr):
-    rrect(cr, 60, 120, 352, 64, 32); cr.set_source_rgba(0, 0, 0, .45); cr.fill()
-    cr.new_path(); cr.arc(100, 152, 14, 0, 2 * math.pi); cr.set_source_rgb(*TEAL); cr.fill()
-    stext(cr, "CELLSPLAINED", 126, 166, 32, WHITE, sw=0, align="l")
+    # brand tag: top-centre, below every app's top UI (TikTok tabs/LIVE, Reels header) and above titles
+    txt = "@cellsplained"; font(cr, 34, True); tw = cr.text_extents(txt).x_advance
+    w = tw + 80; x0 = (W - w) / 2; y0 = 258
+    rrect(cr, x0, y0, w, 58, 29); cr.set_source_rgba(0, 0, 0, .38); cr.fill()
+    cr.new_path(); cr.arc(x0 + 32, y0 + 29, 10, 0, 2 * math.pi); cr.set_source_rgba(*TEAL, .9); cr.fill()
+    stext(cr, txt, x0 + 52, y0 + 41, 34, WHITE, sw=0, align="l", alpha=.85)
 
 def render_scene(i, preview=None):
     start, d = scene_bounds(i)
