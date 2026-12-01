@@ -1,0 +1,223 @@
+{
+ "loop_title": [
+  "WRINKLY FINGERS",
+  "AREN'T SOGGY"
+ ],
+ "caption_subs": [],
+ "scenes": [
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "BATH TIME FACT",
+    "big": "WRINKLY FINGERS|AREN'T SOGGY",
+    "character": {
+     "kind": "hand",
+     "wrinkly": 1,
+     "mood_after": "shock"
+    }
+   },
+   "cues": {
+    "top": 0.1,
+    "big": "not just",
+    "char": 0.4
+   }
+  },
+  {
+   "type": "myth_x",
+   "params": {
+    "claim": "Skin swells like a sponge",
+    "verdict": "NOPE",
+    "character": {
+     "kind": "drop"
+    }
+   },
+   "cues": {
+    "claim": "sponge",
+    "strike": "if that were true",
+    "verdict": "every time"
+   }
+  },
+  {
+   "type": "labelled_diagram",
+   "params": {
+    "title": "THE CLUE",
+    "character": {
+     "kind": "hand",
+     "wrinkly": 0,
+     "mood": "worried"
+    },
+    "labels": [
+     {
+      "text": "nerve damage",
+      "cue": "damage",
+      "side": "left",
+      "color": "red"
+     },
+     {
+      "text": "no wrinkles",
+      "cue": "don't get wrinkles",
+      "side": "right",
+      "color": "yellow"
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "IT'S ON PURPOSE",
+    "character": {
+     "kind": "brain"
+    },
+    "moods": [
+     [
+      0.1,
+      "chill"
+     ],
+     [
+      "on purpose",
+      "happy"
+     ]
+    ],
+    "stamps": [
+     {
+      "text": "NERVOUS SYSTEM",
+      "cue": "nervous system",
+      "color": "teal",
+      "y": 1330
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "HERE'S HOW",
+    "items": [
+     {
+      "kind": "drop",
+      "label": "wet hands"
+     },
+     {
+      "kind": "brain",
+      "label": "nerves fire"
+     },
+     {
+      "kind": "hand",
+      "wrinkly": 0.4,
+      "label": "vessels tighten"
+     }
+    ]
+   },
+   "cues": {
+    "c0": "wet",
+    "c1": "nerves tell",
+    "c2": "tighten"
+   }
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "VOLUME DROPS",
+    "character": {
+     "kind": "hand",
+     "wrinkly": 1,
+     "mood": "shock"
+    },
+    "boom": "folds",
+    "stamps": [
+     {
+      "text": "RIDGES!",
+      "cue": "ridges",
+      "color": "yellow",
+      "y": 1330,
+      "size": 110
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "question",
+   "params": {
+    "text": "SO WHY BOTHER?",
+    "character": {
+     "kind": "hand",
+     "wrinkly": 1
+    },
+    "mood_after": "happy",
+    "stamps": [
+     {
+      "text": "LIKE TYRE TREADS",
+      "cue": "treads",
+      "color": "teal",
+      "y": 1330
+     }
+    ]
+   },
+   "cues": {
+    "text": "why bother",
+    "react": "grip"
+   }
+  },
+  {
+   "type": "compare_cards",
+   "params": {
+    "title": "THE GRIP TEST",
+    "cards": [
+     {
+      "title": "WRINKLY",
+      "value": "faster",
+      "sub": "wet objects",
+      "color": "teal"
+     },
+     {
+      "title": "SMOOTH",
+      "value": "slower",
+      "sub": "wet objects",
+      "color": "pink"
+     }
+    ],
+    "marks": [
+     "tick",
+     "none"
+    ],
+    "citation": "Kareklas et al., Biology Letters (2013)",
+    "stamps": [
+     {
+      "text": "NOT EVERY STUDY AGREES",
+      "cue": "not every study",
+      "color": "white",
+      "y": 1400,
+      "size": 50
+     }
+    ]
+   },
+   "cues": {
+    "c0": 0.2,
+    "c1": 0.7,
+    "marks": "faster"
+   }
+  },
+  {
+   "type": "outro_loop",
+   "params": {
+    "big": "YOUR BODY|GETTING A GRIP",
+    "prompt": "DID YOU KNOW THIS?",
+    "character": {
+     "kind": "hand",
+     "wrinkly": 1,
+     "mood": "happy"
+    }
+   },
+   "cues": {
+    "big": "getting a grip",
+    "prompt": 0.5
+   }
+  }
+ ],
+ "name": "cs03_wrinkly_fingers",
+ "vo": "vo_03_wrinkly_fingers.json"
+}

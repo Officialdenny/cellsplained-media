@@ -1,0 +1,212 @@
+{
+ "loop_title": [
+  "YOUR STOMACH",
+  "IS CLEANING"
+ ],
+ "caption_subs": [],
+ "scenes": [
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "GRRRUMBLE",
+    "big": "YOUR STOMACH|NEVER STOPS",
+    "character": {
+     "kind": "stomach",
+     "mood_after": "shock"
+    }
+   },
+   "cues": {
+    "top": 0.0,
+    "big": "all the time",
+    "char": 0.0
+   }
+  },
+  {
+   "type": "labelled_diagram",
+   "params": {
+    "title": "A SQUEEZING TUBE",
+    "character": {
+     "kind": "stomach"
+    },
+    "labels": [
+     {
+      "text": "food",
+      "cue": "food",
+      "side": "left",
+      "color": "yellow"
+     },
+     {
+      "text": "liquid",
+      "cue": "liquid",
+      "side": "right",
+      "color": "blue"
+     },
+     {
+      "text": "gas",
+      "cue": "gas along",
+      "side": "left",
+      "color": "teal",
+      "dy": 160
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "IT HAS A NAME",
+    "big": "BORBORYGMI",
+    "big_color": "yellow",
+    "character": {
+     "kind": "gas",
+     "mood_after": "happy"
+    }
+   },
+   "cues": {
+    "top": "name",
+    "big": "borborygmi",
+    "char": "squished"
+   }
+  },
+  {
+   "type": "compare_cards",
+   "params": {
+    "title": "WHY LOUDER WHEN HUNGRY?",
+    "cards": [
+     {
+      "title": "FULL",
+      "value": "muffled",
+      "sub": "food softens sound",
+      "color": "teal"
+     },
+     {
+      "title": "EMPTY",
+      "value": "LOUD",
+      "sub": "nothing to muffle",
+      "color": "red"
+     }
+    ],
+    "marks": [
+     "none",
+     "tick"
+    ]
+   },
+   "cues": {
+    "c0": "louder",
+    "c1": "empty",
+    "marks": "muffle"
+   }
+  },
+  {
+   "type": "timer_ring",
+   "params": {
+    "from": 0,
+    "to": 2,
+    "unit": "HRS",
+    "label": "between sweeps",
+    "character": {
+     "kind": "stomach",
+     "mood": "chill"
+    },
+    "mood_end": "worried"
+   },
+   "cues": {
+    "start": "something else",
+    "end": "cleaning cycle"
+   }
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "HOUSEKEEPING CREW",
+    "character": {
+     "kind": "stomach",
+     "mood": "happy",
+     "size": 1.1
+    },
+    "orbit": {
+     "kind": "bubble",
+     "count": 6,
+     "radius": 300
+    },
+    "orbit_cue": "sweep through",
+    "stamps": [
+     {
+      "text": "CLEARING LEFTOVERS",
+      "cue": "leftovers",
+      "color": "teal",
+      "y": 1330
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "ECHO!",
+    "character": {
+     "kind": "stomach",
+     "mood": "shock",
+     "size": 1.2
+    },
+    "boom": "big embarrassing",
+    "stamps": [
+     {
+      "text": "GRRRRRR",
+      "cue": "echoes",
+      "color": "yellow",
+      "y": 1330,
+      "size": 120
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "HUNGER HORMONES",
+    "items": [
+     {
+      "kind": "blob",
+      "color": "purple",
+      "label": "ghrelin"
+     },
+     {
+      "kind": "stomach",
+      "label": "early waves"
+     },
+     {
+      "kind": "gas",
+      "label": "more noise",
+      "mood": "shock"
+     }
+    ]
+   },
+   "cues": {
+    "c0": "ghrelin",
+    "c1": "kick in sooner",
+    "c2": "noisier"
+   }
+  },
+  {
+   "type": "outro_loop",
+   "params": {
+    "big": "SAY IT'S|CLEANING",
+    "prompt": "HAS THIS HAPPENED TO YOU?",
+    "character": {
+     "kind": "stomach",
+     "mood": "happy"
+    }
+   },
+   "cues": {
+    "big": "cleaning",
+    "prompt": "quiet room"
+   }
+  }
+ ],
+ "name": "cs08_stomach_growl",
+ "vo": "vo_08_stomach_growl.json"
+}

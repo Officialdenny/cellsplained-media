@@ -1,0 +1,209 @@
+{
+ "loop_title": [
+  "GOOSEBUMPS ARE",
+  "LEFTOVER FUR"
+ ],
+ "caption_subs": [
+  [
+   "2020",
+   "2020"
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "COLD? SCARED?",
+    "big": "GOOSEBUMPS ARE|LEFTOVER FUR",
+    "character": {
+     "kind": "blob",
+     "color": "orange",
+     "mood_after": "shock"
+    }
+   },
+   "cues": {
+    "top": 0.0,
+    "big": "leftover",
+    "char": 0.0
+   }
+  },
+  {
+   "type": "labelled_diagram",
+   "params": {
+    "title": "MOST HAIRS HAVE A MUSCLE",
+    "character": {
+     "kind": "blob",
+     "color": "pink"
+    },
+    "labels": [
+     {
+      "text": "hair",
+      "cue": "most hairs",
+      "side": "right",
+      "color": "yellow"
+     },
+     {
+      "text": "arrector pili",
+      "cue": "arrector",
+      "side": "left",
+      "color": "teal"
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "THE REFLEX",
+    "items": [
+     {
+      "kind": "icecream",
+      "label": "cold or scared"
+     },
+     {
+      "kind": "brain",
+      "label": "nerves fire"
+     },
+     {
+      "kind": "blob",
+      "color": "orange",
+      "label": "hairs stand up",
+      "mood": "shock"
+     }
+    ]
+   },
+   "cues": {
+    "c0": "cold or frightened",
+    "c1": "nervous system",
+    "c2": "upright"
+   }
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "FUR = PUFFER JACKET",
+    "character": {
+     "kind": "blob",
+     "color": "orange",
+     "size": 1.2
+    },
+    "orbit": {
+     "kind": "bubble",
+     "count": 8,
+     "radius": 300
+    },
+    "orbit_cue": "warm air",
+    "stamps": [
+     {
+      "text": "TRAPS WARM AIR",
+      "cue": "traps",
+      "color": "teal",
+      "y": 1330
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "LOOK BIGGER",
+    "character": {
+     "kind": "blob",
+     "color": "purple",
+     "mood": "shock"
+    },
+    "boom": "back arched",
+    "stamps": [
+     {
+      "text": "LIKE AN ANGRY CAT",
+      "cue": "cat",
+      "color": "yellow",
+      "y": 1330
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "myth_x",
+   "params": {
+    "claim": "We still have fur",
+    "verdict": "BUMPS!",
+    "verdict_color": "yellow",
+    "character": {
+     "kind": "blob",
+     "color": "pink"
+    }
+   },
+   "cues": {
+    "claim": "lost most",
+    "strike": "it's just bumps",
+    "verdict": "never went away"
+   }
+  },
+  {
+   "type": "question",
+   "params": {
+    "text": "HERE'S THE TWIST",
+    "character": {
+     "kind": "blob",
+     "color": "teal"
+    },
+    "mood_after": "shock",
+    "citation": "Shwartz et al., Cell (2020)"
+   },
+   "cues": {
+    "text": "twist",
+    "react": "another job"
+   }
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "IN MICE",
+    "items": [
+     {
+      "kind": "icecream",
+      "label": "long cold"
+     },
+     {
+      "kind": "brain",
+      "label": "same nerves"
+     },
+     {
+      "kind": "blob",
+      "color": "green",
+      "label": "hair grows",
+      "mood": "happy"
+     }
+    ],
+    "citation": "Shwartz et al., Cell (2020)"
+   },
+   "cues": {
+    "c0": "cold lasts",
+    "c1": "wake up",
+    "c2": "grow new hair"
+   }
+  },
+  {
+   "type": "outro_loop",
+   "params": {
+    "big": "FLUFFING FUR|YOU DON'T HAVE",
+    "prompt": "DID YOU KNOW THIS?",
+    "character": {
+     "kind": "blob",
+     "color": "orange",
+     "mood": "happy"
+    }
+   },
+   "cues": {
+    "big": "fluff up",
+    "prompt": 0.5
+   }
+  }
+ ],
+ "name": "cs04_goosebumps",
+ "vo": "vo_04_goosebumps.json"
+}

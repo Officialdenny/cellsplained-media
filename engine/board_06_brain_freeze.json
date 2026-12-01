@@ -1,0 +1,205 @@
+{
+ "loop_title": [
+  "BRAIN FREEZE",
+  "ISN'T YOUR BRAIN"
+ ],
+ "caption_subs": [],
+ "scenes": [
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "IT'S NOT FROZEN",
+    "big": "BRAIN FREEZE|ISN'T YOUR BRAIN",
+    "character": {
+     "kind": "brain",
+     "mood_after": "worried"
+    }
+   },
+   "cues": {
+    "top": 0.1,
+    "big": "blood vessels",
+    "char": 0.4
+   }
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "FIRST",
+    "items": [
+     {
+      "kind": "icecream",
+      "label": "ice cold"
+     },
+     {
+      "kind": "blob",
+      "color": "pink",
+      "label": "roof of mouth"
+     },
+     {
+      "kind": "blob",
+      "color": "blue",
+      "label": "vessels chill",
+      "mood": "shock"
+     }
+    ]
+   },
+   "cues": {
+    "c0": "really cold",
+    "c1": "roof of your mouth",
+    "c2": "fast"
+   }
+  },
+  {
+   "type": "compare_cards",
+   "params": {
+    "title": "ONE IDEA",
+    "cards": [
+     {
+      "title": "SQUEEZE",
+      "value": "tighten",
+      "sub": "blood vessels",
+      "color": "blue"
+     },
+     {
+      "title": "RUSH",
+      "value": "widen",
+      "sub": "blood flows in",
+      "color": "red"
+     }
+    ],
+    "marks": [
+     "none",
+     "none"
+    ]
+   },
+   "cues": {
+    "c0": "tighten up",
+    "c1": "widen",
+    "marks": "widen"
+   }
+  },
+  {
+   "type": "stat_stamp",
+   "params": {
+    "title": "MEASURED IN THE BRAIN",
+    "value": "FLOW SPIKES",
+    "caption": "then the pain fades as it settles",
+    "character": {
+     "kind": "brain",
+     "mood": "shock"
+    },
+    "citation": "Serrador et al. (2012)"
+   },
+   "cues": {
+    "value": "jumping up"
+   }
+  },
+  {
+   "type": "question",
+   "params": {
+    "text": "WHY MY FOREHEAD?",
+    "character": {
+     "kind": "brain",
+     "mood": "worried"
+    },
+    "mood_after": "chill",
+    "stamps": [
+     {
+      "text": "ONE NERVE, WHOLE FACE",
+      "cue": "also covers",
+      "color": "teal",
+      "y": 1330
+     }
+    ]
+   },
+   "cues": {
+    "text": "forehead",
+    "react": "nerve"
+   }
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "WRONG ADDRESS",
+    "character": {
+     "kind": "brain",
+     "mood": "worried"
+    },
+    "moods": [
+     [
+      "can't tell",
+      "shock"
+     ]
+    ],
+    "stamps": [
+     {
+      "text": "FEELS BEHIND YOUR EYES",
+      "cue": "behind your eyes",
+      "color": "yellow",
+      "y": 1330,
+      "size": 60
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "THE MEDICAL NAME",
+    "big": "SPHENOPALATINE|GANGLIONEURALGIA",
+    "big_color": "yellow",
+    "character": {
+     "kind": "icecream",
+     "mood_after": "happy"
+    }
+   },
+   "cues": {
+    "top": "name for it",
+    "big": "sphenopalatine",
+    "char": "mouth full"
+   }
+  },
+  {
+   "type": "stat_stamp",
+   "params": {
+    "title": "THE GOOD NEWS",
+    "value": "1\u20132 MIN",
+    "caption": "it usually passes",
+    "character": {
+     "kind": "brain",
+     "mood": "happy"
+    },
+    "stamps": [
+     {
+      "text": "TONGUE TO ROOF OF MOUTH",
+      "cue": "tongue",
+      "color": "teal",
+      "y": 1360,
+      "size": 52
+     }
+    ]
+   },
+   "cues": {
+    "value": "minute or two"
+   }
+  },
+  {
+   "type": "outro_loop",
+   "params": {
+    "big": "JUST|SLOW DOWN",
+    "prompt": "WHAT'S YOUR FAVOURITE ICE CREAM?",
+    "character": {
+     "kind": "icecream",
+     "mood": "happy"
+    }
+   },
+   "cues": {
+    "big": "slow down",
+    "prompt": "thank you"
+   }
+  }
+ ],
+ "name": "cs06_brain_freeze",
+ "vo": "vo_06_brain_freeze.json"
+}

@@ -493,7 +493,7 @@ class timer_ring(Scene):
     def s(self, cr, t):
         v = lerp(self.p.get("from", 0), self.p.get("to", 20), self.frac(t))
         big_text(cr, f"{int(round(v))} {self.p.get('unit', 'MIN')}", W / 2, 520, 130, WHITE, scale=win(t, .2, .3))
-        if self.p.get("label"): stext(cr, self.p["label"], W / 2, 650, 46, MUTE, sw=0, alpha=win(t, .4, .3), bold=False)
+        if self.p.get("label"): stext(cr, self.p["label"], W / 2, 625, 40, MUTE, sw=0, alpha=win(t, .4, .3), bold=False)
     def events(self):
         a = self.g("start", .5); b = self.g("end", self.d - .4); b = a + max(.6, b - a)
         return [("tick", x) for x in np.arange(a, b, .25)] + [("chime", b)]
@@ -514,7 +514,14 @@ class outro_loop(Scene):
             if len(lt) > 1 and lt[1]: big_text(cr, lt[1], W / 2, 580, 170, YEL, rot=-0.04, scale=back((t - self.tl - .3) / .25))
             return
         tb = self.g("big", .3)
-        if self.p.get("big") and t > tb: stamp_fit(cr, self.p["big"], W / 2, 520, t, tb, self.p.get("big_size", 130), col(self.p.get("big_color"), RED), -0.06)
+        if self.p.get("big") and t > tb:
+            parts = self.p["big"].split("|")
+            c = col(self.p.get("big_color"), YEL)
+            if len(parts) == 1:
+                stamp_fit(cr, parts[0], W / 2, 520, t, tb, self.p.get("big_size", 130), c, -0.06)
+            else:
+                stamp_fit(cr, parts[0], W / 2, 450, t, tb, 96, WHITE, -0.03)
+                stamp_fit(cr, parts[1], W / 2, 610, t, tb + .25, self.p.get("big_size", 130), c, -0.05)
         tp = self.g("prompt", 99)
         if t > tp:
             k = back((t - tp) / .3); bob = 10 * math.sin(t * 8)

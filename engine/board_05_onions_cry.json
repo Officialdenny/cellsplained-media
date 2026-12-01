@@ -1,0 +1,219 @@
+{
+ "loop_title": [
+  "ONIONS ARE",
+  "CHEMICAL WEAPONS"
+ ],
+ "caption_subs": [],
+ "scenes": [
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "SERIOUSLY",
+    "big": "ONIONS MAKE|CHEMICAL WEAPONS",
+    "character": {
+     "kind": "onion",
+     "mood_after": "chill"
+    }
+   },
+   "cues": {
+    "top": 0.0,
+    "big": "chemical weapon",
+    "char": 0.0
+   }
+  },
+  {
+   "type": "labelled_diagram",
+   "params": {
+    "title": "INSIDE AN ONION CELL",
+    "character": {
+     "kind": "onion"
+    },
+    "labels": [
+     {
+      "text": "sulfur",
+      "cue": "sulfur",
+      "side": "left",
+      "color": "yellow"
+     },
+     {
+      "text": "enzyme",
+      "cue": "enzyme",
+      "side": "right",
+      "color": "teal"
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "KNIFE GOES IN",
+    "character": {
+     "kind": "onion",
+     "mood": "shock"
+    },
+    "boom": "breaks those cells",
+    "stamps": [
+     {
+      "text": "THEY MEET",
+      "cue": "finally meet",
+      "color": "yellow",
+      "y": 1330,
+      "size": 100
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "THE REACTION",
+    "items": [
+     {
+      "kind": "blob",
+      "color": "yellow",
+      "label": "sulfur"
+     },
+     {
+      "kind": "blob",
+      "color": "teal",
+      "label": "enzymes"
+     },
+     {
+      "kind": "gas",
+      "label": "tear gas",
+      "mood": "happy"
+     }
+    ],
+    "stamps": [
+     {
+      "text": "syn-propanethial S-oxide",
+      "cue": "gas called",
+      "color": "white",
+      "y": 1330,
+      "size": 46
+     }
+    ],
+    "citation": "Imai et al., Nature (2002)"
+   },
+   "cues": {
+    "c0": "react",
+    "c1": "second enzyme",
+    "c2": "gas called"
+   }
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "INCOMING",
+    "character": {
+     "kind": "onion",
+     "mood": "happy"
+    },
+    "orbit": {
+     "kind": "gas",
+     "count": 7,
+     "radius": 320
+    },
+    "orbit_cue": "floats up",
+    "stamps": [
+     {
+      "text": "STRAIGHT FOR YOUR FACE",
+      "cue": "towards your face",
+      "color": "red",
+      "y": 1330,
+      "size": 60
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "WHY YOU CRY",
+    "items": [
+     {
+      "kind": "gas",
+      "label": "gas hits eyes"
+     },
+     {
+      "kind": "brain",
+      "label": "nerves sting"
+     },
+     {
+      "kind": "drop",
+      "label": "tears!",
+      "mood": "worried"
+     }
+    ]
+   },
+   "cues": {
+    "c0": "reaches your eyes",
+    "c1": "irritates",
+    "c2": "tears"
+   }
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "ONION DEFENCE SYSTEM",
+    "character": {
+     "kind": "onion",
+     "mood": "chill",
+     "size": 1.2
+    },
+    "boom": "face full",
+    "stamps": [
+     {
+      "text": "DON'T BITE ME",
+      "cue": "bites",
+      "color": "yellow",
+      "y": 1330
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "list_cards",
+   "params": {
+    "title": "CRY LESS",
+    "items": [
+     {
+      "label": "sharp knife",
+      "kind": "blob",
+      "color": "teal"
+     },
+     {
+      "label": "chill it first",
+      "kind": "icecream"
+     }
+    ]
+   },
+   "cues": {
+    "i0": "sharp knife",
+    "i1": "chilling"
+   }
+  },
+  {
+   "type": "outro_loop",
+   "params": {
+    "big": "THE ONION IS|FIGHTING BACK",
+    "prompt": "DID YOU KNOW THIS?",
+    "character": {
+     "kind": "onion",
+     "mood": "happy"
+    }
+   },
+   "cues": {
+    "big": "fighting back",
+    "prompt": 0.5
+   }
+  }
+ ],
+ "name": "cs05_onions_cry",
+ "vo": "vo_05_onions_cry.json"
+}

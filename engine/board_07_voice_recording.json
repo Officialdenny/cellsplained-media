@@ -1,0 +1,199 @@
+{
+ "loop_title": [
+  "WHY YOUR VOICE",
+  "SOUNDS WEIRD"
+ ],
+ "caption_subs": [],
+ "scenes": [
+  {
+   "type": "title_slam",
+   "params": {
+    "top": "HATE YOUR VOICE?",
+    "big": "THAT'S HOW|YOU REALLY SOUND",
+    "character": {
+     "kind": "ear",
+     "mood_after": "shock"
+    }
+   },
+   "cues": {
+    "top": "hate",
+    "big": "everyone else hears",
+    "char": 0.4
+   }
+  },
+  {
+   "type": "question",
+   "params": {
+    "text": "TWO WAYS AT ONCE",
+    "character": {
+     "kind": "ear"
+    },
+    "mood_after": "chill"
+   },
+   "cues": {
+    "text": "two ways",
+    "react": "at once"
+   }
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "WAY 1: AIR",
+    "items": [
+     {
+      "kind": "blob",
+      "color": "pink",
+      "label": "your mouth"
+     },
+     {
+      "kind": "gas",
+      "label": "sound waves"
+     },
+     {
+      "kind": "ear",
+      "label": "your ears",
+      "mood": "happy"
+     }
+    ]
+   },
+   "cues": {
+    "c0": "out of your mouth",
+    "c1": "travels",
+    "c2": "into your ears"
+   }
+  },
+  {
+   "type": "chain_reaction",
+   "params": {
+    "title": "WAY 2: BONE",
+    "items": [
+     {
+      "kind": "blob",
+      "color": "pink",
+      "label": "your voice"
+     },
+     {
+      "kind": "blob",
+      "color": "grey",
+      "label": "skull vibrates"
+     },
+     {
+      "kind": "ear",
+      "label": "inner ear",
+      "mood": "shock"
+     }
+    ]
+   },
+   "cues": {
+    "c0": "through your skull",
+    "c1": "vibrations",
+    "c2": "inner ear"
+   }
+  },
+  {
+   "type": "compare_cards",
+   "params": {
+    "title": "IN YOUR HEAD",
+    "cards": [
+     {
+      "title": "BONE",
+      "value": "deeper",
+      "sub": "low sounds boosted",
+      "color": "teal"
+     },
+     {
+      "title": "AIR",
+      "value": "normal",
+      "sub": "what others hear",
+      "color": "pink"
+     }
+    ],
+    "marks": [
+     "tick",
+     "none"
+    ]
+   },
+   "cues": {
+    "c0": "low sounds",
+    "c1": "your own head",
+    "marks": "deeper and richer"
+   }
+  },
+  {
+   "type": "myth_x",
+   "params": {
+    "claim": "Bone sound in recordings",
+    "verdict": "NO BONE",
+    "verdict_color": "red",
+    "character": {
+     "kind": "ear",
+     "mood": "worried"
+    }
+   },
+   "cues": {
+    "claim": "only captures",
+    "strike": "no bone",
+    "verdict": "higher"
+   }
+  },
+  {
+   "type": "character_scene",
+   "params": {
+    "title": "WHY IT FEELS WRONG",
+    "character": {
+     "kind": "brain",
+     "mood": "worried"
+    },
+    "moods": [
+     [
+      "feels wrong",
+      "shock"
+     ]
+    ],
+    "stamps": [
+     {
+      "text": "THE CRINGE HAS A NAME",
+      "cue": "name for that cringe",
+      "color": "yellow",
+      "y": 1330,
+      "size": 60
+     }
+    ]
+   },
+   "cues": {}
+  },
+  {
+   "type": "stat_stamp",
+   "params": {
+    "title": "PSYCHOLOGISTS CALL IT",
+    "value": "VOICE CONFRONTATION",
+    "caption": "loads of people feel it",
+    "character": {
+     "kind": "ear",
+     "mood": "shock"
+    },
+    "citation": "Holzman & Rousey (1966)"
+   },
+   "cues": {
+    "value": "voice confrontation"
+   }
+  },
+  {
+   "type": "outro_loop",
+   "params": {
+    "big": "NOBODY THINKS|IT'S WEIRD",
+    "prompt": "DO YOU HATE YOUR VOICE TOO?",
+    "character": {
+     "kind": "ear",
+     "mood": "happy"
+    }
+   },
+   "cues": {
+    "big": "nobody else",
+    "prompt": "how you sound"
+   }
+  }
+ ],
+ "name": "cs07_voice_recording",
+ "vo": "vo_07_voice_recording.json"
+}
