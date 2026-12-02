@@ -1,0 +1,332 @@
+{
+ "52_teeth_chatter": {
+  "slot": "Sun 27 Dec 10:30",
+  "format": "organ skit",
+  "cast": {
+   "N": "narrator",
+   "TOOTH": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "TOOTH",
+    "B-b-brrr! Why can't I stop r-rattling?!"
+   ],
+   [
+    "N",
+    "Your teeth aren't doing that on their own. Your brain is."
+   ],
+   [
+    "BRAIN",
+    "Core temperature dropping. Time to make some heat."
+   ],
+   [
+    "N",
+    "Deep in your brain, an area called the hypothalamus works like a thermostat. When it senses you're getting too cold, it tells your muscles to shiver."
+   ],
+   [
+    "N",
+    "Shivering is lots of tiny, fast muscle squeezes. They don't move you anywhere. They just burn fuel, and that makes heat."
+   ],
+   [
+    "N",
+    "Your jaw muscles join in too. When they shiver, your top and bottom teeth knock together. That's the chatter."
+   ],
+   [
+    "N",
+    "Your body also squeezes the blood vessels near your skin, to keep warm blood deep inside. That's why your fingers and nose feel cold first."
+   ],
+   [
+    "TOOTH",
+    "Can somebody please get me a scarf?"
+   ],
+   [
+    "TOOTH",
+    "So I'm basically a heater?"
+   ],
+   [
+    "N",
+    "Kind of! In one study, people shivering at their hardest made about five times more heat than when resting."
+   ],
+   [
+    "BRAIN",
+    "Warm again. Shivering, cancelled."
+   ],
+   [
+    "N",
+    "Once you warm up, your brain calls it off, and your teeth go quiet. What makes your teeth chatter? Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "53_chocolate_melt": {
+  "slot": "Sun 27 Dec 18:00",
+  "format": "organ skit",
+  "cast": {
+   "N": "narrator",
+   "CHOC": "posh_female",
+   "TONGUE": "small_high"
+  },
+  "beats": [
+   [
+    "CHOC",
+    "Hello, tongue. I'm about to disappear."
+   ],
+   [
+    "TONGUE",
+    "Wait, why are you melting? You were solid a second ago!"
+   ],
+   [
+    "N",
+    "It's all down to cocoa butter, the fat that holds chocolate together."
+   ],
+   [
+    "N",
+    "Cocoa butter melts at around thirty four degrees. Room temperature is far cooler, so the bar stays snappy in the box."
+   ],
+   [
+    "N",
+    "But the inside of your mouth is roughly thirty six to thirty seven degrees. That's just above cocoa butter's melting point, so it starts to melt."
+   ],
+   [
+    "CHOC",
+    "I was made to do this, darling."
+   ],
+   [
+    "N",
+    "Chocolate makers even cool and warm it in careful steps, called tempering, so the fat sets into the right crystals. That gives the shine, the snap, and that smooth melt."
+   ],
+   [
+    "N",
+    "Melting also soaks up a little heat from your tongue, which is part of why good chocolate can feel cool and silky."
+   ],
+   [
+    "N",
+    "Milk and white chocolate also contain milk fat, which softens them, so they tend to melt even more easily."
+   ],
+   [
+    "CHOC",
+    "Keep me away from radiators, darling."
+   ],
+   [
+    "TONGUE",
+    "So you're not rude. You're just science."
+   ],
+   [
+    "N",
+    "That's why it melts in your mouth, and sometimes in your pocket. What's your favourite festive chocolate? Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "54_NYE_fireworks_jump": {
+  "slot": "Thu 31 Dec 10:30",
+  "format": "what happens when",
+  "cast": {
+   "N": "narrator",
+   "EAR": "small_high",
+   "BRAIN": "brit_smug",
+   "HEART": "deep_panicky"
+  },
+  "beats": [
+   [
+    "N",
+    "Midnight. You know the fireworks are coming. Then BANG, and you still jump."
+   ],
+   [
+    "EAR",
+    "Incoming! Super loud, super sudden!"
+   ],
+   [
+    "N",
+    "A sudden loud sound zips from your ear straight to your brainstem, the oldest part of your brain. It doesn't wait for you to think."
+   ],
+   [
+    "N",
+    "That's the startle reflex. Your eyes start to blink within about thirty to forty milliseconds. That's faster than you can decide anything."
+   ],
+   [
+    "N",
+    "Then the rest follows like a wave. Neck, shoulders, arms, and finally legs, all in a fraction of a second."
+   ],
+   [
+    "N",
+    "One of the fastest parts of the reflex is in your jaw. Your chewing muscle can clench before almost anything else."
+   ],
+   [
+    "EAR",
+    "Sorry! I can't turn the volume down!"
+   ],
+   [
+    "HEART",
+    "Whoa! Speeding up!"
+   ],
+   [
+    "N",
+    "Your heart rate can jump too, as your body gets ready for danger that isn't there."
+   ],
+   [
+    "BRAIN",
+    "Apologies. It was only fireworks."
+   ],
+   [
+    "N",
+    "Knowing a bang is coming can soften the jump, but it rarely stops it completely. Big booms can even be felt in your chest, because strong sound waves are pressure as well as sound."
+   ],
+   [
+    "N",
+    "Your body is just trying to keep you safe. Happy New Year's Eve! Are you a jumper? Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "55_NYE_midnight_second_wind": {
+  "slot": "Thu 31 Dec 18:00",
+  "format": "organ skit",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "small_high",
+   "CLOCK": "brit_smug"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "I've been awake all day. I'm exhausted."
+   ],
+   [
+    "CLOCK",
+    "Nope. Not yet. Stay up."
+   ],
+   [
+    "N",
+    "Two systems decide when you feel sleepy. One is sleep pressure, which builds up the longer you've been awake."
+   ],
+   [
+    "N",
+    "The other is your body clock, a tiny cluster of cells deep in your brain. Through the day, it sends a stronger and stronger wake-up signal to fight that pressure."
+   ],
+   [
+    "N",
+    "That signal tends to peak in the evening, in the few hours before your usual bedtime. Scientists call it the wake maintenance zone, or the forbidden zone for sleep."
+   ],
+   [
+    "BRAIN",
+    "So that's why I suddenly feel wide awake at ten!"
+   ],
+   [
+    "N",
+    "Exactly. It's a big part of why that late-night second wind feels so real."
+   ],
+   [
+    "CLOCK",
+    "Okay. Bedtime's here. I'm handing over."
+   ],
+   [
+    "N",
+    "When your bedtime arrives, the wake-up signal fades, and built-up sleep pressure can take over. Staying up to see the new year? You may feel the crash after."
+   ],
+   [
+    "N",
+    "So enjoy the countdown, then get some sleep. What time do you crash? Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "56_NEWYEAR_21_day_myth": {
+  "slot": "Fri 1 Jan 10:30",
+  "format": "myth-buster",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "small_high"
+  },
+  "beats": [
+   [
+    "N",
+    "New year, new habit. And everyone says it only takes twenty one days. Sadly, that's a myth."
+   ],
+   [
+    "BRAIN",
+    "Wait. Then how long do I need?"
+   ],
+   [
+    "N",
+    "The twenty one days idea traces back to a 1960 self-help book by a surgeon. He said patients took a minimum of about twenty one days to get used to changes, like a new face."
+   ],
+   [
+    "N",
+    "That's adjusting, not forming a habit. When researchers at University College London tracked people building new healthy habits, it took about sixty six days on average."
+   ],
+   [
+    "N",
+    "And it ranged from eighteen days to an estimated two hundred and fifty four, depending on the person and the habit."
+   ],
+   [
+    "BRAIN",
+    "Two hundred and fifty four?! I'll never make it."
+   ],
+   [
+    "N",
+    "Good news. In that study, missing a single day didn't seriously set people back. Doing it consistently mattered more."
+   ],
+   [
+    "N",
+    "Habits form when you repeat something in the same situation, until your brain starts doing it on autopilot. So tie your new habit to something you already do, like after brushing your teeth."
+   ],
+   [
+    "BRAIN",
+    "Same time, same place. Got it."
+   ],
+   [
+    "N",
+    "So don't quit on day twenty two. Happy New Year! What habit are you starting? Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "57_NEWYEAR_cold_dip_shock": {
+  "slot": "Fri 1 Jan 18:00",
+  "format": "what happens when",
+  "cast": {
+   "N": "narrator",
+   "LUNGS": "deep_panicky",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "N",
+    "New Year's Day dip? Here's what cold water does to your body in the first minute."
+   ],
+   [
+    "LUNGS",
+    "Huhhh! I can't stop gasping!"
+   ],
+   [
+    "N",
+    "That's cold water shock. When cold water hits your skin, you take a big involuntary gasp, then start breathing fast and hard."
+   ],
+   [
+    "N",
+    "Your skin's blood vessels clamp shut, and your heart rate and blood pressure shoot up. Your heart has to work much harder."
+   ],
+   [
+    "N",
+    "The RNLI counts anything below fifteen degrees as cold water, and UK seas average just twelve. So this can happen even on a mild day."
+   ],
+   [
+    "BRAIN",
+    "Don't panic. It passes."
+   ],
+   [
+    "N",
+    "The good news is that the worst of cold water shock usually passes within about a minute or two."
+   ],
+   [
+    "N",
+    "That's why the RNLI's advice, if you ever fall in, is to float to live. Tilt your head back, spread your arms and legs, and float until your breathing calms down."
+   ],
+   [
+    "LUNGS",
+    "Okay. Breathing slowing down."
+   ],
+   [
+    "N",
+    "Then you can swim to safety or call for help. Remember: float to live. Would you do a New Year dip? Follow for a new body fact every day."
+   ]
+  ]
+ }
+}
