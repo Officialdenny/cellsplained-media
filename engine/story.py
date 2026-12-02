@@ -399,7 +399,7 @@ class counter(Scene):
         a = self.g("start", .4)
         if t < a: return
         v = lerp(self.p.get("from", 0), self.p.get("to", 100), self.frac(t)); d = self.p.get("decimals", 0)
-        txt = f"{self.p.get('prefix', '')}{v:.{d}f}{self.p.get('unit', '')}"
+        txt = f"{self.p.get('prefix', '')}{v:,.{d}f}{self.p.get('unit', '')}"
         big_text(cr, txt, W / 2, 560, self.p.get("size", 200), col(self.p.get("color"), YEL), scale=back((t - a) / .3))
         if self.p.get("sub"): stext(cr, self.p["sub"], W / 2, 720, 54, WHITE, sw=10, alpha=win(t, a + .3, .3))
     def events(self):

@@ -26,6 +26,18 @@ COVERS = {
     "14_pins_needles": ("WHAT ARE", "PINS & NEEDLES?", {"kind": "blob", "color": "orange"}, "shock", "YOUR LEG ISN'T ASLEEP"),
     "15_bones_rebuild": ("YOUR BONES ARE", "REBUILDING NOW", {"kind": "blob", "color": "white"}, "shock", "10% EVERY YEAR"),
     "16_eye_twitch": ("WHY DOES YOUR", "EYE TWITCH?", {"kind": "blob", "color": "teal"}, "worried", "DON'T PANIC"),
+    "17_yawn": ("TRY NOT TO", "YAWN", {"kind": "blob", "color": "teal"}, "sleepy", "BET YOU CAN'T"),
+    "18_hiccups": ("WHAT ACTUALLY", "CAUSES HICCUPS?", {"kind": "lungs"}, "shock", "68 YEARS STRAIGHT"),
+    "19_blind_spot": ("THERE'S A HOLE", "IN YOUR VISION", {"kind": "blob", "color": "blue"}, "shock", "TRY THE TEST"),
+    "20_ears_pop": ("WHY DO YOUR", "EARS POP?", {"kind": "ear"}, "shock", "A HIDDEN TUBE"),
+    "21_hypnic_jerk": ("THAT FALLING JOLT", "AS YOU SLEEP", {"kind": "blob", "color": "purple"}, "shock", "IT HAS A NAME"),
+    "22_cant_hum": ("PINCH YOUR NOSE", "AND HUM", {"kind": "blob", "color": "pink"}, "shock", "YOU CAN'T"),
+    "23_sneeze_eyes": ("CAN YOU SNEEZE", "WITH EYES OPEN?", {"kind": "blob", "color": "yellow"}, "shock", "EYES WON'T POP OUT"),
+    "24_heart_beats": ("YOUR HEART", "NEVER STOPS", {"kind": "heart"}, "happy", "100,000 BEATS A DAY"),
+    "25_head_rush": ("STOOD UP", "TOO FAST?", {"kind": "blob", "color": "red"}, "shock", "WHY YOU SEE STARS"),
+    "26_side_stitch": ("WHAT IS A", "SIDE STITCH?", {"kind": "blob", "color": "orange"}, "worried", "STILL A MYSTERY"),
+    "27_earwax": ("STOP CLEANING", "YOUR EARS", {"kind": "ear"}, "shock", "EARWAX HELPS YOU"),
+    "28_sore_muscles": ("IT'S NOT", "LACTIC ACID", {"kind": "blob", "color": "orange"}, "worried", "WHY YOU'RE SO SORE"),
 }
 
 
