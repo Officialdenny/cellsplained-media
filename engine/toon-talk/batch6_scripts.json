@@ -1,0 +1,697 @@
+{
+ "53_chocolate_melt": {
+  "slot": "Sun 27 Dec 18:00",
+  "cast": {
+   "N": "narrator",
+   "CHOC": "posh_female",
+   "TONGUE": "small_high"
+  },
+  "beats": [
+   [
+    "CHOC",
+    "Hello, tongue. I'm about to disappear!"
+   ],
+   [
+    "TONGUE",
+    "Wait, why are you melting? You were rock solid a second ago!"
+   ],
+   [
+    "N",
+    "It's all because of cocoa butter, the fat that holds chocolate together."
+   ],
+   [
+    "N",
+    "Cocoa butter starts to melt at around thirty four degrees. A normal room is much cooler than that, so the bar stays hard and snappy."
+   ],
+   [
+    "N",
+    "But the inside of your mouth is about thirty six to thirty seven degrees. That's just warm enough to melt it."
+   ],
+   [
+    "CHOC",
+    "I was made to do this, darling."
+   ],
+   [
+    "N",
+    "Chocolate makers even heat it and cool it in careful steps, called tempering. That makes the fat set in just the right way, so it's shiny, it snaps, and it melts smoothly."
+   ],
+   [
+    "N",
+    "Melting also takes a tiny bit of heat from your tongue, which is part of why good chocolate can feel cool and silky."
+   ],
+   [
+    "N",
+    "Milk and white chocolate have milk fat in them too, which makes them softer, so they melt even more easily."
+   ],
+   [
+    "CHOC",
+    "So please, keep me away from radiators."
+   ],
+   [
+    "TONGUE",
+    "So you're not rude. You're just science!"
+   ],
+   [
+    "N",
+    "That's why it melts in your mouth, and sometimes in your pocket. Tell me in the comments, milk, dark or white? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "59_mint_feels_cold": {
+  "slot": "Mon 28 Dec 10:30",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "brit_smug",
+   "MINT": "small_high"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "Emergency! It's freezing in the mouth!"
+   ],
+   [
+    "N",
+    "Relax, it's just a mint. Nothing in your mouth actually got colder."
+   ],
+   [
+    "MINT",
+    "Hehe. I didn't change the temperature. I just tricked you."
+   ],
+   [
+    "N",
+    "Your mouth is full of tiny sensors that work like cold alarms. When something cold touches them, they send your brain a message saying, it's cold!"
+   ],
+   [
+    "N",
+    "Menthol, the stuff in mint, fits into those same cold sensors, like a key in a lock. It switches them on, even though nothing is actually cold."
+   ],
+   [
+    "BRAIN",
+    "So I've been lied to?"
+   ],
+   [
+    "N",
+    "Pretty much! Your brain just reads the alarm. It can't tell whether it was set off by ice or by a mint."
+   ],
+   [
+    "N",
+    "And here's the weird part. Menthol makes those sensors extra jumpy. So a sip of cold water after a mint can feel even icier."
+   ],
+   [
+    "MINT",
+    "That's my favourite trick."
+   ],
+   [
+    "N",
+    "Chilli does the opposite. It switches on your heat sensors, which is why spicy food feels hot, even straight from the fridge."
+   ],
+   [
+    "BRAIN",
+    "My mouth is full of liars."
+   ],
+   [
+    "N",
+    "Your mouth isn't broken, it's just been hacked by a sweet. Comment below if you've ever tried cold water right after a mint. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "58_dessert_stomach": {
+  "slot": "Mon 28 Dec 18:00",
+  "cast": {
+   "N": "narrator",
+   "STOMACH": "deep_panicky",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "STOMACH",
+    "I'm completely full. Not one more bite of turkey!"
+   ],
+   [
+    "BRAIN",
+    "Ooh, look. Christmas pudding!"
+   ],
+   [
+    "STOMACH",
+    "Okay, maybe just one bite."
+   ],
+   [
+    "N",
+    "Ever felt totally stuffed, but still found room for dessert? Scientists call it sensory specific satiety, a fancy way of saying you get bored of one taste."
+   ],
+   [
+    "N",
+    "As you keep eating the same food, it slowly becomes less tasty and less exciting to your brain. Your tenth roast potato just doesn't hit like the first."
+   ],
+   [
+    "N",
+    "But a brand new food, with a different taste and texture, still seems exciting, so your appetite for it bounces back."
+   ],
+   [
+    "BRAIN",
+    "Sweet! Something new!"
+   ],
+   [
+    "N",
+    "In experiments, people rated a food they'd just eaten as less pleasant, much more than foods they hadn't eaten yet."
+   ],
+   [
+    "N",
+    "Some scientists think this helped our ancestors eat a mix of foods, so they got lots of different nutrients."
+   ],
+   [
+    "STOMACH",
+    "So it's not greed, it's survival?"
+   ],
+   [
+    "N",
+    "Maybe! It's also why a buffet makes it so easy to eat more than you planned."
+   ],
+   [
+    "N",
+    "So your dessert stomach isn't a second stomach, it's your brain getting excited about something new. So, what's your dessert stomach always ready for? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "60_winter_dry_skin": {
+  "slot": "Tue 29 Dec 10:30",
+  "cast": {
+   "N": "narrator",
+   "SKIN": "small_high",
+   "DROP": "posh_female"
+  },
+  "beats": [
+   [
+    "SKIN",
+    "Why am I so itchy and flaky? I'm turning into a crisp!"
+   ],
+   [
+    "N",
+    "Blame the winter air. It's stealing water from your skin."
+   ],
+   [
+    "N",
+    "Cold air can't hold much moisture. Then indoors, the heating warms that air up, and it gets even drier."
+   ],
+   [
+    "DROP",
+    "This dry air is pulling on me. I'm escaping!"
+   ],
+   [
+    "N",
+    "Your skin's top layer works like a brick wall. The bricks are flat skin cells, and the cement between them is made of natural fats that keep water in."
+   ],
+   [
+    "N",
+    "When the air is really dry, more water escapes through that wall. The top layer gets stiff, tiny cracks open up, and your skin feels tight, rough and itchy."
+   ],
+   [
+    "SKIN",
+    "So I'm not broken, I'm just thirsty?"
+   ],
+   [
+    "N",
+    "Pretty much. And very hot showers can make it worse, because hot water can wash away some of those natural fats."
+   ],
+   [
+    "N",
+    "That's why moisturiser helps. It adds a thin layer on top, like a lid, so less water can escape."
+   ],
+   [
+    "DROP",
+    "Fine. I'll stay."
+   ],
+   [
+    "SKIN",
+    "Smooth again!"
+   ],
+   [
+    "N",
+    "So in winter, your skin isn't getting old, it's just drying out. Comment below, which part of you dries out first every winter? Hands? Lips? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "61_blocked_nose_at_night": {
+  "slot": "Tue 29 Dec 18:00",
+  "cast": {
+   "N": "narrator",
+   "NOSE": "small_high"
+  },
+  "beats": [
+   [
+    "NOSE",
+    "I was fine all day. Why do I block up the second you lie down?"
+   ],
+   [
+    "N",
+    "It's not your imagination. Lying down really can make a stuffy nose worse."
+   ],
+   [
+    "N",
+    "The inside of your nose is lined with soft, spongy tissue, packed with tiny blood vessels. When you have a cold, that tissue swells up."
+   ],
+   [
+    "N",
+    "When you're standing, gravity helps blood drain down from your head. But when you lie flat, more blood stays in your head, and that spongy tissue swells even more."
+   ],
+   [
+    "NOSE",
+    "So I'm basically a sponge filling up?"
+   ],
+   [
+    "N",
+    "Exactly! And mucus can't drain down the back of your throat as easily, so it just sits there."
+   ],
+   [
+    "N",
+    "Here's a weird one. Lie on your side, and the lower side of your nose often blocks up more, while the top side clears."
+   ],
+   [
+    "NOSE",
+    "Wait, so if I flip over?"
+   ],
+   [
+    "N",
+    "The blockage often swaps sides too. That's partly gravity, and partly your nose's natural habit of taking turns."
+   ],
+   [
+    "N",
+    "That's why an extra pillow can help. Raising your head lets gravity drain things again."
+   ],
+   [
+    "NOSE",
+    "Pillows. Got it."
+   ],
+   [
+    "N",
+    "So your nose isn't being dramatic. It's just gravity. Tell me in the comments, which side of your nose blocks up first? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "62_croaky_voice": {
+  "slot": "Wed 30 Dec 10:30",
+  "cast": {
+   "N": "narrator",
+   "VOICE": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "VOICE",
+    "Hello? Hellooo? Why do I sound like a frog?"
+   ],
+   [
+    "N",
+    "When you've got a cold, your voice can go croaky, or even disappear. Here's why."
+   ],
+   [
+    "N",
+    "Your voice comes from two tiny folds of tissue in your throat, called vocal cords. When you talk, air from your lungs makes them vibrate, over a hundred times every second."
+   ],
+   [
+    "N",
+    "When they're smooth and light, they vibrate evenly, and that gives you a clear voice."
+   ],
+   [
+    "VOICE",
+    "That's me on a good day!"
+   ],
+   [
+    "N",
+    "But a cold can make them swollen and puffy. Heavier cords vibrate more slowly and unevenly, so your voice sounds deeper, rougher and croaky."
+   ],
+   [
+    "N",
+    "If they swell a lot, they may not close properly, so air leaks through the gap. That's when your voice cracks, or vanishes."
+   ],
+   [
+    "VOICE",
+    "So I'm not gone, I'm just puffy?"
+   ],
+   [
+    "N",
+    "Exactly. Resting your voice and sipping water gives them time to calm down. It usually gets better within a week or two."
+   ],
+   [
+    "BRAIN",
+    "No singing in the shower, then."
+   ],
+   [
+    "VOICE",
+    "Aww."
+   ],
+   [
+    "N",
+    "So that frog voice is just your vocal cords being a bit swollen. Comment below, have you ever lost your voice completely? What did you sound like? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "63_deja_vu": {
+  "slot": "Wed 30 Dec 18:00",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "small_high",
+   "MEMORY": "brit_smug"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "Wait. Hasn't this happened before?"
+   ],
+   [
+    "N",
+    "That's deja vu. It's French for already seen, and lots of people have felt it at least once."
+   ],
+   [
+    "N",
+    "Scientists still aren't completely sure what causes it, but one of the best ideas involves two different jobs your brain does."
+   ],
+   [
+    "N",
+    "One part gives you a feeling that says, this seems familiar. Another part actually finds the memory, like where you saw it, and when."
+   ],
+   [
+    "MEMORY",
+    "I've checked the files. Nothing here!"
+   ],
+   [
+    "N",
+    "Deja vu might happen when the familiar feeling switches on, but no real memory turns up. So you feel like you've been here before, without knowing why."
+   ],
+   [
+    "N",
+    "In one study, people felt deja vu more often when a new scene was laid out like a place they had seen before, without realising it."
+   ],
+   [
+    "BRAIN",
+    "So I'm not a time traveller?"
+   ],
+   [
+    "N",
+    "Sadly not. It's more like a tiny glitch in your memory filing system, and it's usually harmless."
+   ],
+   [
+    "N",
+    "Funnily enough, it's most common in teenagers and young adults, and tends to happen less as people get older."
+   ],
+   [
+    "MEMORY",
+    "Filing complete."
+   ],
+   [
+    "N",
+    "So next time it happens, it's just your brain double checking. When did you last get deja vu? Tell me below. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "54_NYE_fireworks_jump": {
+  "slot": "Thu 31 Dec 10:30",
+  "cast": {
+   "N": "narrator",
+   "HEART": "deep_panicky",
+   "EAR": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "HEART",
+    "Whoa! Why did I just jump? I knew it was coming!"
+   ],
+   [
+    "N",
+    "You knew the fireworks were coming, and you still jumped. Here's why."
+   ],
+   [
+    "N",
+    "A sudden loud bang travels from your ears straight to your brain stem. That's an old, fast part of your brain, and it doesn't wait for you to think."
+   ],
+   [
+    "N",
+    "It sets off the startle reflex. Your eyes start to blink in about a thirtieth of a second. That's way faster than you can make a decision."
+   ],
+   [
+    "N",
+    "Then a wave rolls down your body. Neck, shoulders, arms, and finally your legs, all in a split second."
+   ],
+   [
+    "EAR",
+    "Sorry! I can't turn the volume down!"
+   ],
+   [
+    "N",
+    "Your heart can speed up too, as your body gets ready for danger that isn't really there."
+   ],
+   [
+    "BRAIN",
+    "Apologies. It was only fireworks."
+   ],
+   [
+    "N",
+    "Knowing it's coming can make the jump smaller, but it rarely stops it completely."
+   ],
+   [
+    "N",
+    "And big booms can even be felt in your chest, because strong sound waves push on your whole body, not just your ears."
+   ],
+   [
+    "HEART",
+    "Okay, okay. Calming down."
+   ],
+   [
+    "N",
+    "Your body is just trying to keep you safe. Happy New Year's Eve! Tell me in the comments, are you a jumper or a calm watcher when the fireworks start? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "55_NYE_second_wind": {
+  "slot": "Thu 31 Dec 18:00",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "small_high",
+   "CLOCK": "brit_smug"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "I've been awake all day. So why do I suddenly feel wide awake now?"
+   ],
+   [
+    "CLOCK",
+    "Because I'm not done yet. Stay up!"
+   ],
+   [
+    "N",
+    "Two big things decide when you feel sleepy. The first is sleep pressure. It builds up the longer you've been awake, like sand filling a bucket."
+   ],
+   [
+    "N",
+    "The second is your body clock, a tiny group of cells deep in your brain. All day, it sends out a wake up signal that pushes back against that sleepiness."
+   ],
+   [
+    "N",
+    "That wake up signal gets strongest in the evening, a few hours before your usual bedtime. Scientists even call it the forbidden zone for sleep."
+   ],
+   [
+    "BRAIN",
+    "So that's why I'm buzzing at ten o'clock!"
+   ],
+   [
+    "N",
+    "Exactly. It's likely a big part of that late night second wind."
+   ],
+   [
+    "CLOCK",
+    "Okay, it's bedtime. I'm handing over."
+   ],
+   [
+    "N",
+    "Once you pass your usual bedtime, the wake up signal fades, and all that sleep pressure can take over."
+   ],
+   [
+    "N",
+    "So if you're staying up to see in the new year, you might feel the crash soon after midnight."
+   ],
+   [
+    "BRAIN",
+    "Countdown first. Then sleep."
+   ],
+   [
+    "N",
+    "Enjoy the countdown, then get some rest. Comment below, are you making it to midnight, or sleeping right through it? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "56_NEWYEAR_21_day_myth": {
+  "slot": "Fri 1 Jan 10:30",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "small_high"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "New year, new me! It only takes twenty one days to build a habit, right?"
+   ],
+   [
+    "N",
+    "Sorry to break it to you, but that twenty one day rule is a myth."
+   ],
+   [
+    "N",
+    "It comes from a self help book written by a surgeon in 1960. He noticed his patients took at least about three weeks to get used to changes, like a new face after surgery."
+   ],
+   [
+    "N",
+    "But getting used to something isn't the same as building a habit."
+   ],
+   [
+    "BRAIN",
+    "Okay, so how long does it really take?"
+   ],
+   [
+    "N",
+    "Researchers at University College London tracked people building new healthy habits. On average, it took about sixty six days for the habit to feel automatic."
+   ],
+   [
+    "N",
+    "And it varied a lot, from eighteen days to an estimated two hundred and fifty four, depending on the person and the habit."
+   ],
+   [
+    "BRAIN",
+    "Two hundred and fifty four?! I'll never make it!"
+   ],
+   [
+    "N",
+    "Good news. Missing one day didn't really set people back. Sticking with it mattered more than being perfect."
+   ],
+   [
+    "N",
+    "The trick is to do it at the same time or place every day, like straight after brushing your teeth, until your brain runs it on autopilot."
+   ],
+   [
+    "BRAIN",
+    "Same time, same place. Got it."
+   ],
+   [
+    "N",
+    "So don't give up on day twenty two. Happy New Year! And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "57_NEWYEAR_cold_dip": {
+  "slot": "Fri 1 Jan 18:00",
+  "cast": {
+   "N": "narrator",
+   "LUNGS": "deep_panicky",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "LUNGS",
+    "Ah! Ah! Why can't I stop gasping?"
+   ],
+   [
+    "N",
+    "That's what cold water does to your body in the first minute or so. It's called cold water shock."
+   ],
+   [
+    "N",
+    "When cold water hits your skin, you take a huge gasp you can't control, then you start breathing fast and hard."
+   ],
+   [
+    "N",
+    "The blood vessels in your skin squeeze tight, and your heart rate and blood pressure shoot up. Your heart has to work much harder."
+   ],
+   [
+    "LUNGS",
+    "I can't slow down!"
+   ],
+   [
+    "N",
+    "The lifeboat charity, the RNLI, says anything below fifteen degrees counts as cold water. UK seas average about twelve, so this can happen even on a mild day."
+   ],
+   [
+    "BRAIN",
+    "Don't panic. This passes."
+   ],
+   [
+    "N",
+    "The good news is, the worst of it usually passes within about a minute."
+   ],
+   [
+    "N",
+    "That's why the RNLI's advice, if you ever fall in, is float to live. Tilt your head back, spread your arms and legs, and float until your breathing calms down."
+   ],
+   [
+    "LUNGS",
+    "Okay. Breathing slowing down."
+   ],
+   [
+    "N",
+    "Then you can swim to safety, or call for help."
+   ],
+   [
+    "N",
+    "Doing a New Year's Day dip? Go with an organised group, and remember, float to live. Would you ever do one? Tell me below. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "64_ears_ringing": {
+  "slot": "Sat 2 Jan 10:30",
+  "cast": {
+   "N": "narrator",
+   "EAR": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "EAR",
+    "The party's over. So why can I still hear a beeeep?"
+   ],
+   [
+    "N",
+    "That ringing after a loud night is a sign your ears took in too much noise."
+   ],
+   [
+    "N",
+    "Deep inside your ear is a curly tube, shaped like a snail shell. It's lined with thousands of tiny hair cells that turn sound into signals for your brain."
+   ],
+   [
+    "N",
+    "Loud music or fireworks bend and shake those hair cells really hard. After all that, some of them get worn out and stressed."
+   ],
+   [
+    "EAR",
+    "My hairs are exhausted!"
+   ],
+   [
+    "N",
+    "Scientists think stressed hair cells and nerves can keep firing even when it's quiet. Your brain hears that as a ring, a buzz or a hiss."
+   ],
+   [
+    "N",
+    "It often fades in a day or two, but fading doesn't always mean no damage."
+   ],
+   [
+    "N",
+    "But here's the serious bit. In humans, those hair cells don't grow back. Lots of very loud nights can damage them for good."
+   ],
+   [
+    "EAR",
+    "Wait, I only get one set?"
+   ],
+   [
+    "N",
+    "Yep. That's why earplugs at gigs, and keeping your headphones turned down, really matter."
+   ],
+   [
+    "BRAIN",
+    "Noted. Volume down."
+   ],
+   [
+    "N",
+    "So that ringing is your ears asking for a break. Comment below if you've ever left a gig with ringing ears. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ }
+}
