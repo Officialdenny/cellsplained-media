@@ -387,5 +387,64 @@
     "Warm up, the shivering stops, and your teeth finally go quiet. And that's... sell splained! Follow for a new body fact every day."
    ]
   ]
+ },
+ "52v3_teeth_chatter": {
+  "slot": "Sun 27 Dec 10:30",
+  "format": "organ skit v3 (plain English)",
+  "cast": {
+   "N": "narrator",
+   "TOOTH": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "TOOTH",
+    "I can't stop shaking! Somebody help!"
+   ],
+   [
+    "N",
+    "Your teeth aren't doing that, your brain is."
+   ],
+   [
+    "BRAIN",
+    "We're getting cold. Turning the heating on!"
+   ],
+   [
+    "N",
+    "Deep in your brain, there's a tiny control centre that works like a thermostat. When it senses you're getting cold, it tells your muscles to shiver."
+   ],
+   [
+    "N",
+    "Shivering means your muscles tighten and relax, really fast, again and again. All that work burns energy, and burning energy makes heat."
+   ],
+   [
+    "N",
+    "Your jaw muscles shiver too. Each tiny squeeze makes your top and bottom teeth knock together. That's the chattering."
+   ],
+   [
+    "TOOTH",
+    "Wait, so I'm a heater?"
+   ],
+   [
+    "N",
+    "Pretty much! When people shiver as hard as they can, their bodies can make up to about five times as much heat as when resting. That's like switching on five heaters instead of one."
+   ],
+   [
+    "N",
+    "Your body has another trick. It squeezes the blood vessels near your skin narrower, so more warm blood stays deep inside, around your heart and other organs. That's why your fingers and nose get cold first."
+   ],
+   [
+    "TOOTH",
+    "Somebody get me a scarf!"
+   ],
+   [
+    "BRAIN",
+    "Okay, we're warm again. Heating off."
+   ],
+   [
+    "N",
+    "Once you warm up, the shivering stops, and your teeth finally go quiet. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
  }
 }

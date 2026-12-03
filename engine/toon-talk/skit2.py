@@ -344,7 +344,7 @@ def draw_prop(cr, p, t, t0):
                 rrect(cr, xx - 45, ty - (70 if row == 0 else 0) + (0 if row == 0 else -70) + (0 if row == 0 else 0), 90, 90, 22)
                 cr.set_source_rgb(.99, .97, .92); cr.fill_preserve(); cr.set_line_width(6); cr.set_source_rgb(*OUT); cr.stroke()
     elif k == "vessel":  # skin layer + vessel narrowing
-        u = eio(lt / 1.6); wv = lerp(120, 44, u)
+        u = eio(lt / 3.0); wv = lerp(130, 70, u)
         cr.rectangle(0, y - 260, W, 120); cr.set_source_rgb(1.0, .80, .70); cr.fill()
         text(cr, "SKIN", 120, y - 185, 44, OUT, WHITE, 0, align="l")
         rrect(cr, -20, y - wv / 2, W + 40, wv, wv / 2); cr.set_source_rgb(.85, .25, .32); cr.fill_preserve(); cr.set_line_width(7); cr.set_source_rgb(*OUT); cr.stroke()
