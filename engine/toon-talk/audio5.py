@@ -49,6 +49,8 @@ def sfx(k, d=1.0):
     if k == "pop": return tone(500, .12, 30, .001, 900) * .5
     if k == "pop2": return tone(700, .1, 35, .001, 1200) * .35
     if k == "cut": return noise(.18, 25, 6) * .12
+    if k == "whoosh": return noise(.35, 7, 12) * np.sin(np.linspace(0, np.pi, int(.35 * SR))) * .35
+    if k == "thump": return tone(110, .25, 14, .002, 60) * .6
     if k == "boing": return tone(180, .45, 6, .002, 420) * np.sin(np.linspace(0, 60, int(.45 * SR))) * .45
     if k == "squelch": return (noise(.3, 12, 20) * .6 + tone(140, .3, 10, .01, 70) * .5) * .5
     if k == "sparkle": return sum(tone(f, .35, 9) * .12 for f in (1800, 2400, 3100))

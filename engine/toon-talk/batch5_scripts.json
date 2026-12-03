@@ -328,5 +328,64 @@
     "Then you can swim to safety or call for help. Remember: float to live. Would you do a New Year dip? Follow for a new body fact every day."
    ]
   ]
+ },
+ "52v2_teeth_chatter": {
+  "slot": "Sun 27 Dec 10:30",
+  "format": "organ skit v2",
+  "cast": {
+   "N": "narrator",
+   "TOOTH": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "TOOTH",
+    "I can't. Stop. Shaking!"
+   ],
+   [
+    "N",
+    "Your teeth aren't doing that. Your brain is."
+   ],
+   [
+    "BRAIN",
+    "Body temperature's dropping. Turning the heating on."
+   ],
+   [
+    "N",
+    "Deep in your brain sits the hypothalamus. It works like a thermostat, and when it senses you're getting cold, it orders your muscles to shiver."
+   ],
+   [
+    "N",
+    "Shivering is your muscles squeezing and relaxing, super fast, over and over. That burns fuel, and burning fuel makes heat."
+   ],
+   [
+    "N",
+    "Your jaw muscles get the order too. Every tiny squeeze snaps your teeth together. That's the chatter."
+   ],
+   [
+    "TOOTH",
+    "So I'm... a heater?"
+   ],
+   [
+    "N",
+    "Pretty much! In one study, people shivering at their hardest made about five times more heat than at rest."
+   ],
+   [
+    "N",
+    "And here's the sneaky part. Your body also squeezes the blood vessels near your skin, to keep warm blood deep in your core. That's why your fingers and nose go cold first."
+   ],
+   [
+    "TOOTH",
+    "Somebody get me a scarf."
+   ],
+   [
+    "BRAIN",
+    "Warm again. Heating off."
+   ],
+   [
+    "N",
+    "Warm up, the shivering stops, and your teeth finally go quiet. And that's... sell splained! Follow for a new body fact every day."
+   ]
+  ]
  }
 }
