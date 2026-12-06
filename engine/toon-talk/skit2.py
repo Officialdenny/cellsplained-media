@@ -11,7 +11,7 @@ import numpy as np, cairo
 W, H, FPS = 1080, 1920, 30
 OUT = (0.17, 0.08, 0.10)
 WHITE = (1, 1, 1); YEL = (1.0, 0.84, 0.20); TEAL = (0.25, 0.85, 0.80)
-PAL = {"stomach": (1.0, .58, .62), "nose": (.98, .76, .62), "drop": (.45, .78, 1.0), "pudding": (.42, .25, .16), "skin": (1.0, .80, .68), "mint": (1, 1, 1), "muscle": (0.93, 0.36, 0.38), "mito": (1.0, 0.62, 0.30), "tooth": (0.98, 0.97, 0.93), "brain": (1.0, 0.66, 0.74), "choc": (0.48, 0.28, 0.17), "tongue": (1.0, 0.50, 0.58),
+PAL = {"carrot": (1.0, .55, .15), "eye": (1, 1, 1), "foot": (.98, .78, .64), "potato": (.95, .72, .35), "stomach": (1.0, .58, .62), "nose": (.98, .76, .62), "drop": (.45, .78, 1.0), "pudding": (.42, .25, .16), "skin": (1.0, .80, .68), "mint": (1, 1, 1), "muscle": (0.93, 0.36, 0.38), "mito": (1.0, 0.62, 0.30), "tooth": (0.98, 0.97, 0.93), "brain": (1.0, 0.66, 0.74), "choc": (0.48, 0.28, 0.17), "tongue": (1.0, 0.50, 0.58),
        "ear": (0.96, 0.74, 0.60), "heart": (0.95, 0.30, 0.38), "blob": (0.45, 0.80, 0.95), "clock": (1.0, 0.85, 0.35),
        "lungs": (1.0, 0.60, 0.66), "calendar": (1, 1, 1)}
 
@@ -185,12 +185,33 @@ def p_pudding(cr, x, y, s):
     cr.move_to(x - .7 * s, y + .55 * s); cr.curve_to(x - .75 * s, y - .75 * s, x + .75 * s, y - .75 * s, x + .7 * s, y + .55 * s)
     cr.curve_to(x + .4 * s, y + .75 * s, x - .4 * s, y + .75 * s, x - .7 * s, y + .55 * s); cr.close_path()
 def p_skin(cr, x, y, s): rrect(cr, x - .62 * s, y - .62 * s, 1.24 * s, 1.3 * s, .3 * s)
-PATHS = {"stomach": p_stomach, "nose": p_nose, "drop": p_drop, "lungs": p_lungs, "pudding": p_pudding, "skin": p_skin, "mint": p_blob, "muscle": p_muscle, "mito": p_mito, "tooth": p_tooth, "brain": p_brain, "choc": p_choc, "tongue": p_tongue, "ear": p_ear, "heart": p_heart,
+def p_carrot(cr, x, y, s):
+    cr.move_to(x - .5 * s, y - .55 * s); cr.curve_to(x - .2 * s, y - .7 * s, x + .2 * s, y - .7 * s, x + .5 * s, y - .55 * s)
+    cr.curve_to(x + .4 * s, y + .1 * s, x + .15 * s, y + .7 * s, x, y + .95 * s)
+    cr.curve_to(x - .15 * s, y + .7 * s, x - .4 * s, y + .1 * s, x - .5 * s, y - .55 * s); cr.close_path()
+def p_eye(cr, x, y, s): cr.arc(x, y, .64 * s, 0, 2 * math.pi)
+def p_foot(cr, x, y, s):  # footprint-style sole, toes drawn as details
+    cr.move_to(x, y - .62 * s)
+    cr.curve_to(x + .5 * s, y - .62 * s, x + .62 * s, y - .1 * s, x + .48 * s, y + .3 * s)
+    cr.curve_to(x + .38 * s, y + .6 * s, x + .4 * s, y + .92 * s, x, y + .92 * s)
+    cr.curve_to(x - .4 * s, y + .92 * s, x - .38 * s, y + .6 * s, x - .48 * s, y + .3 * s)
+    cr.curve_to(x - .62 * s, y - .1 * s, x - .5 * s, y - .62 * s, x, y - .62 * s); cr.close_path()
+def p_potato(cr, x, y, s):
+    cr.save(); cr.translate(x, y); cr.rotate(-.15); cr.scale(1, .8); cr.arc(0, 0, .7 * s, 0, 2 * math.pi); cr.restore()
+PATHS = {"carrot": p_carrot, "eye": p_eye, "foot": p_foot, "potato": p_potato, "stomach": p_stomach, "nose": p_nose, "drop": p_drop, "lungs": p_lungs, "pudding": p_pudding, "skin": p_skin, "mint": p_blob, "muscle": p_muscle, "mito": p_mito, "tooth": p_tooth, "brain": p_brain, "choc": p_choc, "tongue": p_tongue, "ear": p_ear, "heart": p_heart,
          "blob": p_blob, "clock": p_clock, "calendar": p_calendar, }
-FACE_DY = {"stomach": .05, "nose": .2, "drop": .2, "lungs": .05, "pudding": .1, "skin": .0, "mint": 0, "muscle": -.05, "mito": -.05, "tooth": -.15, "brain": -.05, "choc": -.2, "tongue": -.2, "ear": -.15, "heart": -.1, "blob": 0, "clock": 0, "calendar": .1}
+FACE_DY = {"carrot": -.15, "eye": .22, "foot": .15, "potato": .05, "stomach": .05, "nose": .2, "drop": .2, "lungs": .05, "pudding": .1, "skin": .0, "mint": 0, "muscle": -.05, "mito": -.05, "tooth": -.15, "brain": -.05, "choc": -.2, "tongue": -.2, "ear": -.15, "heart": -.1, "blob": 0, "clock": 0, "calendar": .1}
 
 def draw_body(cr, kind, x, y, s, col, t, extra=None):
     pth = PATHS[kind]
+    if kind == "foot":  # five toes along the top
+        for (tx, ty, tr) in [(-.42, -.62, .13), (-.2, -.8, .14), (.05, -.86, .15), (.3, -.8, .13), (.5, -.62, .11)]:
+            cr.arc(x + tx * s, y + ty * s, tr * s, 0, 2 * math.pi); cr.set_source_rgb(*col); cr.fill_preserve(); cr.set_line_width(.05 * s); cr.set_source_rgb(*OUT); cr.stroke()
+    if kind == "carrot":  # leafy top behind the body
+        for i, ang in enumerate((-.5, 0, .5)):
+            cr.save(); cr.translate(x + ang * .3 * s, y - .6 * s); cr.rotate(ang + math.sin(t * 3 + i) * .08)
+            cr.move_to(0, 0); cr.curve_to(-.18 * s, -.25 * s, -.1 * s, -.5 * s, 0, -.55 * s); cr.curve_to(.1 * s, -.5 * s, .18 * s, -.25 * s, 0, 0); cr.restore()
+            cr.set_source_rgb(.3, .75, .35); cr.fill_preserve(); cr.set_line_width(.04 * s); cr.set_source_rgb(*OUT); cr.stroke()
     cr.new_path(); pth(cr, x, y, s); path = cr.copy_path()
     # flat base
     cr.set_source_rgb(*col); cr.fill_preserve(); cr.save(); cr.clip()
@@ -244,6 +265,21 @@ def draw_body(cr, kind, x, y, s, col, t, extra=None):
         cr.set_line_width(.045 * s); cr.set_source_rgb(*shade(col, .75)); cr.move_to(x - .55 * s, y + .22 * s)
         for i in range(6): cr.rel_curve_to(.06 * s, -.28 * s, .12 * s, -.28 * s, .18 * s, 0) if i % 2 == 0 else cr.rel_curve_to(.06 * s, .28 * s, .12 * s, .28 * s, .18 * s, 0)
         cr.stroke()
+    if kind == "carrot":
+        cr.set_line_width(.035 * s); cr.set_source_rgb(*shade(col, .72))
+        for gy in (-.25, .1, .45): cr.move_to(x - .25 * s * (1 - gy), y + gy * s); cr.line_to(x - .05 * s, y + gy * s)
+        cr.stroke()
+    if kind == "eye":
+        cr.arc(x, y - .3 * s, .25 * s, 0, 2 * math.pi); cr.set_source_rgb(.30, .62, .95); cr.fill()
+        cr.arc(x, y - .3 * s, .12 * s, 0, 2 * math.pi); cr.set_source_rgb(*OUT); cr.fill()
+        cr.arc(x - .06 * s, y - .36 * s, .045 * s, 0, 2 * math.pi); cr.set_source_rgb(1, 1, 1); cr.fill()
+        cr.set_line_width(.025 * s); cr.set_source_rgba(.9, .3, .35, .6)
+        for a in (2.6, 3.4, -.2, .5): cr.move_to(x + math.cos(a) * .62 * s, y + math.sin(a) * .62 * s); cr.line_to(x + math.cos(a) * .45 * s, y + math.sin(a) * .5 * s)
+        cr.stroke()
+    if kind == "potato":
+        for (dx_, dy_) in [(-.3, -.25), (.25, .35), (.35, -.15)]:
+            cr.arc(x + dx_ * s, y + dy_ * s, .05 * s, 0, 2 * math.pi); cr.set_source_rgb(*shade(col, .6)); cr.fill()
+        cr.save(); cr.translate(x, y + .2 * s); cr.scale(1, .5); cr.arc(0, 0, .6 * s, .2, math.pi - .2); cr.restore(); cr.set_line_width(.08 * s); cr.set_source_rgba(.75, .45, .15, .5); cr.stroke()
     if kind == "calendar":
         cr.rectangle(x - .62 * s, y - .62 * s, 1.24 * s, .32 * s); cr.set_source_rgb(.92, .25, .3); cr.fill()
     cr.restore()
@@ -518,6 +554,73 @@ def draw_prop(cr, p, t, t0):
         for i in range(p.get("n", 5)):
             cr.save(); cr.translate(x - 160 + i * 80, y - 20 - (i % 2) * 18); cr.scale(1, .75); cr.arc(0, 0, 44, 0, 2 * math.pi); cr.restore()
             cr.set_source_rgb(.95, .78, .35); cr.fill_preserve(); cr.set_line_width(6); cr.set_source_rgb(*OUT); cr.stroke()
+    elif k == "door":  # open doorway, optional 'swing' after lt
+        rrect(cr, x - 170, y - 330, 340, 560, 18); cr.set_source_rgb(.55, .36, .22); cr.fill_preserve(); cr.set_line_width(9); cr.set_source_rgb(*OUT); cr.stroke()
+        rrect(cr, x - 135, y - 295, 270, 525, 10); cr.set_source_rgb(.98, .93, .80); cr.fill()
+        u = ease(lt / .8) if p.get("swing", True) else 0
+        cr.move_to(x - 135, y - 295); cr.line_to(x - 135 + 270 * (1 - .75 * u), y - 295 + 40 * u); cr.line_to(x - 135 + 270 * (1 - .75 * u), y + 230 - 40 * u); cr.line_to(x - 135, y + 230); cr.close_path()
+        cr.set_source_rgb(.72, .50, .32); cr.fill_preserve(); cr.set_line_width(7); cr.set_source_rgb(*OUT); cr.stroke()
+        cr.arc(x - 135 + 270 * (1 - .75 * u) - 25, y - 30, 12, 0, 2 * math.pi); cr.set_source_rgb(1, .8, .3); cr.fill()
+    elif k == "notes":  # floating music notes
+        for i in range(5):
+            u = ((lt * .45 + i * .2) % 1.0); xx = x + (i - 2) * 120 + math.sin(lt * 2 + i) * 30; yy = y - u * 380
+            cr.save(); cr.translate(xx, yy); cr.rotate(math.sin(lt * 3 + i) * .25)
+            cr.save(); cr.scale(1, .75); cr.arc(0, 0, 26, 0, 2 * math.pi); cr.restore(); cr.set_source_rgba(*col, 1 - u); cr.fill()
+            cr.rectangle(18, -90, 9, 90); cr.fill(); cr.move_to(27, -90); cr.curve_to(60, -75, 60, -45, 40, -30); cr.set_line_width(9); cr.set_source_rgba(*col, 1 - u); cr.stroke(); cr.restore()
+    elif k == "wind":  # wind streaks blowing from left
+        cr.set_line_cap(cairo.LINE_CAP_ROUND)
+        for i in range(6):
+            u = ((lt * .9 + i * .17) % 1.0); yy = y - 220 + i * 85; xx = -200 + u * (W + 400)
+            cr.move_to(xx - 160, yy); cr.curve_to(xx - 80, yy - 20, xx, yy + 20, xx + 60, yy - 10)
+            cr.set_line_width(10); cr.set_source_rgba(1, 1, 1, .75 * math.sin(u * math.pi)); cr.stroke()
+    elif k == "plane":  # little WW2 plane crossing with radar rings
+        u = (lt * .18) % 1.0; xx = -150 + u * (W + 300)
+        cr.save(); cr.translate(xx, y)
+        rrect(cr, -110, -22, 220, 44, 22); cr.set_source_rgb(.45, .55, .40); cr.fill_preserve(); cr.set_line_width(7); cr.set_source_rgb(*OUT); cr.stroke()
+        cr.move_to(-25, -12); cr.line_to(15, -95); cr.line_to(45, -95); cr.line_to(30, -12); cr.close_path(); cr.move_to(-25, 12); cr.line_to(15, 95); cr.line_to(45, 95); cr.line_to(30, 12); cr.close_path()
+        cr.move_to(-110, 0); cr.line_to(-140, -45); cr.line_to(-120, -45); cr.line_to(-90, -10); cr.close_path()
+        cr.set_source_rgb(.38, .47, .33); cr.fill_preserve(); cr.set_line_width(6); cr.set_source_rgb(*OUT); cr.stroke(); cr.restore()
+        if p.get("radar", True):
+            for i in range(3):
+                r = ((lt * .6 + i / 3) % 1.0) * 380; cr.arc(W / 2, y + 520, r, math.pi * 1.15, math.pi * 1.85)
+                cr.set_line_width(8); cr.set_source_rgba(.4, 1, .6, 1 - r / 380); cr.stroke()
+    elif k == "dreamcloud":  # thought cloud with stars; fades out after fade_at_rel
+        fade = clamp((lt - p.get("fade_at_rel", 99)) / 1.5); a = (1 - fade) * ease(lt / .5)
+        for (cx, cy, r) in [(-150, 0, 110), (-40, -60, 130), (90, -30, 120), (170, 30, 90), (0, 50, 110), (-110, 60, 80)]:
+            cr.arc(x + cx, y + cy, r, 0, 2 * math.pi); cr.new_sub_path()
+        cr.set_source_rgba(1, 1, 1, .95 * a); cr.fill()
+        for i in range(5):
+            sx = x - 150 + i * 75; sy = y - 10 + math.sin(lt * 2 + i) * 25
+            cr.arc(sx, sy, 14, 0, 2 * math.pi); cr.set_source_rgba(.65, .5, 1, a); cr.fill()
+        for (cx, cy, r) in [(60, 210, 26), (100, 270, 16)]:
+            cr.arc(x + cx, y + cy, r, 0, 2 * math.pi); cr.set_source_rgba(1, 1, 1, .9 * a); cr.fill()
+    elif k == "canals":  # three loops of the inner ear with swirling fluid dots
+        spin = p.get("spin", 1.0)
+        for i, (cx, cy, rx, ry, rot) in enumerate([(-130, -40, 150, 110, -.3), (110, -70, 120, 150, .4), (20, 120, 170, 90, 0)]):
+            cr.save(); cr.translate(x + cx, y + cy); cr.rotate(rot); cr.scale(1, ry / rx); cr.arc(0, 0, rx, 0, 2 * math.pi); cr.restore()
+            cr.set_line_width(46); cr.set_source_rgb(*OUT); cr.stroke_preserve(); cr.set_line_width(32); cr.set_source_rgb(1, .86, .78); cr.stroke()
+            for j in range(4):
+                a = j * math.pi / 2 + lt * 2.2 * spin * (1 if i % 2 else -1)
+                px = math.cos(a) * rx; py = math.sin(a) * rx
+                cr.save(); cr.translate(x + cx, y + cy); cr.rotate(rot); cr.scale(1, ry / rx); cr.arc(px, py, 11 * rx / ry if ry < rx else 11, 0, 2 * math.pi); cr.restore()
+                cr.set_source_rgb(.35, .7, 1); cr.fill()
+        cr.arc(x - 10, y + 10, 50, 0, 2 * math.pi); cr.set_source_rgb(1, .86, .78); cr.fill_preserve(); cr.set_line_width(8); cr.set_source_rgb(*OUT); cr.stroke()
+    elif k == "germs":  # wobbly green bacteria
+        n = p.get("n", 7)
+        for i in range(n):
+            gx = x + math.cos(i * 2.4) * (120 + 60 * (i % 3)) + math.sin(lt * 1.5 + i) * 15
+            gy = y + math.sin(i * 2.4) * (90 + 40 * (i % 2)) + math.cos(lt * 1.8 + i) * 12
+            cr.save(); cr.translate(gx, gy); cr.rotate(i + lt * .5); cr.scale(1, .55); cr.arc(0, 0, 40, 0, 2 * math.pi); cr.restore()
+            cr.set_source_rgb(.55, .82, .35); cr.fill_preserve(); cr.set_line_width(6); cr.set_source_rgb(*OUT); cr.stroke()
+            for e in (-1, 1): cr.arc(gx + e * 9, gy - 4, 4.5, 0, 2 * math.pi); cr.set_source_rgb(*OUT); cr.fill()
+    elif k == "tears":  # teardrops falling from both sides of an eye actor at x,y (size s)
+        sz = p.get("s", 280); n = 3 if not p.get("heavy") else 5
+        for side in (-1, 1):
+            for i in range(n):
+                u = ((lt * (1.1 if p.get("heavy") else .8) + i / n) % 1.0)
+                xx = x + side * (.58 * sz + 25 * u); yy = y + .05 * sz + u * 380
+                cr.save(); cr.translate(xx, yy); cr.scale(.32, .32); p_drop(cr, 0, 0, 100); cr.restore()
+                cr.set_source_rgba(.45, .78, 1, 1 - u * .8); cr.fill_preserve(); cr.set_line_width(4); cr.set_source_rgba(*OUT, 1 - u * .8); cr.stroke()
     elif k == "range":  # bar from a to b
         u = ease(lt / 1.2); x0, x1 = 140, W - 140
         rrect(cr, x0, y - 30, x1 - x0, 60, 30); cr.set_source_rgb(1, 1, 1); cr.fill_preserve(); cr.set_line_width(8); cr.set_source_rgb(*OUT); cr.stroke()
@@ -603,7 +706,7 @@ def draw_actor(cr, a, t, t0, shot):
     # contact shadow
     cr.save(); cr.translate(x, y + s * 1.0); cr.scale(1, .18); cr.arc(0, 0, s * .55, 0, 2 * math.pi); cr.restore()
     cr.set_source_rgba(0, 0, 0, .18); cr.fill()
-    limbs = a.get("limbs", kind in ("tooth", "brain", "choc", "tongue", "ear", "heart", "blob", "muscle", "mito", "stomach", "nose", "drop", "lungs", "pudding", "skin", "mint", "clock"))
+    limbs = a.get("limbs", kind in ("carrot", "eye", "foot", "potato", "tooth", "brain", "choc", "tongue", "ear", "heart", "blob", "muscle", "mito", "stomach", "nose", "drop", "lungs", "pudding", "skin", "mint", "clock"))
     lc = shade(col, .9) if kind != "tooth" else (0.96, 0.93, 0.86)
     if limbs:  # legs behind body
         hop = abs(math.sin(t * 9)) * .05 * s if a.get("fx") in ("shiver", "squeeze") else 0

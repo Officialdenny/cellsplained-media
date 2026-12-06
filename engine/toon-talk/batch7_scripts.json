@@ -1,0 +1,698 @@
+{
+ "65_doorway_forget": {
+  "slot": "Mon 14 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "brit_smug",
+   "MEMORY": "small_high"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "Right. I came in here for something. What was it?"
+   ],
+   [
+    "N",
+    "You walk into a room, and the reason you came in just vanishes. It's not just you. Scientists have tested this."
+   ],
+   [
+    "N",
+    "In some experiments, people forgot things more after walking through a doorway than after walking the same distance in one room."
+   ],
+   [
+    "MEMORY",
+    "It's the door's fault!"
+   ],
+   [
+    "N",
+    "Sort of. Your brain doesn't record your day as one long video. It chops it into short scenes, like chapters in a book."
+   ],
+   [
+    "N",
+    "A doorway tells your brain one scene has ended and a new one has started. So it files the old scene away, and your plan gets filed with it."
+   ],
+   [
+    "BRAIN",
+    "So it's not gone, it's just in the wrong drawer?"
+   ],
+   [
+    "N",
+    "Exactly. It's still in there, it's just harder to reach from the new room."
+   ],
+   [
+    "MEMORY",
+    "Found it! You wanted your phone charger."
+   ],
+   [
+    "N",
+    "Want to beat it? Say the reason out loud before you go. Or picture yourself grabbing the thing as you walk."
+   ],
+   [
+    "BRAIN",
+    "Phone charger. Phone charger. Phone charger."
+   ],
+   [
+    "N",
+    "So it's not a bad memory, it's your brain tidying up. Comment below, what did you last forget walking into a room? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "66_music_chills": {
+  "slot": "Tue 15 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "brit_smug",
+   "SKIN": "small_high"
+  },
+  "beats": [
+   [
+    "SKIN",
+    "The song's at the big bit and I've gone all tingly!"
+   ],
+   [
+    "N",
+    "Ever get shivers down your spine at the best part of a song? Scientists call it frisson. Basically, musical chills."
+   ],
+   [
+    "N",
+    "It usually happens at a surprise. A key change, a choir coming in, or a voice suddenly getting louder."
+   ],
+   [
+    "BRAIN",
+    "I love a good key change."
+   ],
+   [
+    "N",
+    "One brain scan study found that at those peak moments, your brain released dopamine. That's the chemical linked to reward and pleasure, the same system that lights up with food you love."
+   ],
+   [
+    "N",
+    "And your brain even gets excited just before the big moment, because it can tell it's coming."
+   ],
+   [
+    "SKIN",
+    "That's why the goosebumps hit right on cue?"
+   ],
+   [
+    "N",
+    "Yes. The rush of feeling sets off the same goosebump reflex you get in the cold, so the hairs on your arms stand up."
+   ],
+   [
+    "BRAIN",
+    "So the song is basically giving me a treat."
+   ],
+   [
+    "N",
+    "Not everyone feels it, though. In studies, roughly half to two thirds of people, sometimes more, say they get music chills."
+   ],
+   [
+    "SKIN",
+    "Lucky us!"
+   ],
+   [
+    "N",
+    "So those chills are your reward system dancing along. Which song gives you chills every time? Tell me in the comments. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "67_eyes_water_cold": {
+  "slot": "Wed 16 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "DROP": "small_high",
+   "NOSE": "deep_panicky"
+  },
+  "beats": [
+   [
+    "DROP",
+    "It's freezing and windy, and now I'm crying. I'm not even sad!"
+   ],
+   [
+    "N",
+    "Your eyes water in cold wind for a simple reason. They're trying to protect themselves."
+   ],
+   [
+    "N",
+    "The front of your eye needs to stay wet all the time. It's covered in a thin layer of tears that you never even notice."
+   ],
+   [
+    "N",
+    "Cold, dry wind dries that layer out fast, and it can sting and irritate the eye."
+   ],
+   [
+    "DROP",
+    "Emergency! Send more water!"
+   ],
+   [
+    "N",
+    "So your eyes make a big rush of extra tears to wash and wet the surface. These are called reflex tears."
+   ],
+   [
+    "N",
+    "The trouble is, they make more than the eye can hold. Your tears normally drain away through tiny holes in the corner of your eyelids."
+   ],
+   [
+    "N",
+    "When too many arrive at once, they spill over onto your cheeks."
+   ],
+   [
+    "NOSE",
+    "And where do you think the rest goes? Me!"
+   ],
+   [
+    "N",
+    "Yep. Those tiny drains lead into your nose. That's partly why your nose runs when your eyes water."
+   ],
+   [
+    "DROP",
+    "So I'm doing my job a bit too well."
+   ],
+   [
+    "N",
+    "Wraparound sunglasses can help on windy days. Comment below if your eyes stream every winter walk. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "68_carrot_myth": {
+  "slot": "Thu 17 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "CARROT": "posh_female",
+   "EYE": "small_high"
+  },
+  "beats": [
+   [
+    "CARROT",
+    "Eat me and you'll see in the dark. Trust me, darling."
+   ],
+   [
+    "N",
+    "Your parents probably said carrots help you see in the dark. It's half true, and the other half is a war story."
+   ],
+   [
+    "N",
+    "Carrots contain something your body turns into vitamin A. Your eyes need vitamin A to work properly in dim light."
+   ],
+   [
+    "EYE",
+    "So I do need them!"
+   ],
+   [
+    "N",
+    "You need enough vitamin A. People who don't get enough can really struggle to see at night."
+   ],
+   [
+    "N",
+    "But if you already get enough, extra carrots won't give you super night vision. Your eyes don't keep upgrading."
+   ],
+   [
+    "CARROT",
+    "Excuse me?"
+   ],
+   [
+    "N",
+    "So why do we all believe it? In World War Two, British pilots were shooting down enemy planes at night, helped by new radar."
+   ],
+   [
+    "N",
+    "The story goes that Britain didn't want the enemy to find out about the radar. So the pilots' success got credited to carrots instead."
+   ],
+   [
+    "N",
+    "Historians still argue about how much of that was planned, but the carrot story stuck around for over eighty years."
+   ],
+   [
+    "EYE",
+    "I've been eating carrots for a cover story?"
+   ],
+   [
+    "N",
+    "Carrots are still good for you, just not magic. Did someone tell you this growing up? Comment below. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "69_hangry": {
+  "slot": "Fri 18 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "STOMACH": "deep_panicky",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "STOMACH",
+    "Nobody talk to me until I've eaten. I mean it!"
+   ],
+   [
+    "N",
+    "Hangry is real. That's hungry and angry at the same time. And there's actual science behind it."
+   ],
+   [
+    "N",
+    "Your brain runs mostly on sugar from your blood. When you haven't eaten for a while, that sugar level starts to drop."
+   ],
+   [
+    "BRAIN",
+    "Running low on fuel. Patience levels dropping."
+   ],
+   [
+    "N",
+    "If it drops far enough, your body releases stress hormones, like adrenaline and cortisol, to push more sugar back into your blood."
+   ],
+   [
+    "N",
+    "Those same hormones get your body ready for a fight. So small things start to feel more annoying than they really are."
+   ],
+   [
+    "STOMACH",
+    "Why is everyone chewing so loudly?"
+   ],
+   [
+    "N",
+    "There's another part too. In one study, hungry people were more likely to judge the people and things around them harshly."
+   ],
+   [
+    "N",
+    "But when people noticed they were just hungry, the grumpiness was smaller."
+   ],
+   [
+    "BRAIN",
+    "So just knowing I'm hangry helps?"
+   ],
+   [
+    "N",
+    "It does. And a snack helps even more."
+   ],
+   [
+    "N",
+    "So next time you snap at someone, check when you last ate. Who's the most hangry person you know? Tag them below. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "70_forget_dreams": {
+  "slot": "Sat 19 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "brit_smug",
+   "MEMORY": "small_high"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "I had the best dream ever. It was about... no. It's gone."
+   ],
+   [
+    "N",
+    "Most people dream every night, even if they don't remember it. So why do most dreams vanish the moment you wake up?"
+   ],
+   [
+    "N",
+    "Most vivid dreaming happens in a sleep stage called R E M sleep. During it, some parts of your brain are busy, but the system that saves new memories is turned way down."
+   ],
+   [
+    "MEMORY",
+    "Sorry, the save button's off tonight."
+   ],
+   [
+    "N",
+    "Scientists think one reason is noradrenaline, a chemical that helps lock memories in. It drops very low during that stage."
+   ],
+   [
+    "N",
+    "So your brain experiences the dream, but it barely writes it down."
+   ],
+   [
+    "BRAIN",
+    "Then why do I sometimes remember them?"
+   ],
+   [
+    "N",
+    "If you wake up during or right after a dream, it's still fresh. That's why alarm clocks often leave you with a half remembered dream."
+   ],
+   [
+    "N",
+    "But even then, it fades within minutes unless you think about it straight away."
+   ],
+   [
+    "MEMORY",
+    "Quick, write it down!"
+   ],
+   [
+    "N",
+    "That's the trick. Keep a notebook by your bed and jot your dream down the second you wake up. People who do this start remembering more dreams."
+   ],
+   [
+    "N",
+    "So your dreams aren't gone, they were just never saved. What's the weirdest dream you remember? Tell me below. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "71_tip_of_tongue": {
+  "slot": "Sun 20 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "BRAIN": "brit_smug",
+   "TONGUE": "small_high"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "It's that actor. From that film. It starts with an S. It's right there!"
+   ],
+   [
+    "TONGUE",
+    "Don't look at me, I haven't got it."
+   ],
+   [
+    "N",
+    "That frustrating feeling has a name. Scientists call it a tip of the tongue moment. And almost everyone gets them."
+   ],
+   [
+    "N",
+    "Studies suggest most people have about one a week, and they become a bit more common as we get older."
+   ],
+   [
+    "N",
+    "Here's what's happening. Your brain stores what a word means in one place, and how it sounds in another."
+   ],
+   [
+    "N",
+    "In a tip of the tongue moment, you've found the meaning. You know exactly who you mean. But the link to the sound has failed for a moment."
+   ],
+   [
+    "BRAIN",
+    "I can see his face! I just can't hear the name."
+   ],
+   [
+    "N",
+    "That's why you often know the first letter, or how many syllables it has. Part of the sound has come through, just not all of it."
+   ],
+   [
+    "N",
+    "Trying harder can make it worse, because your brain keeps grabbing the wrong word and getting stuck on it."
+   ],
+   [
+    "N",
+    "The best move is to stop trying and do something else. The answer often pops up on its own a little later."
+   ],
+   [
+    "BRAIN",
+    "Sebastian! It was Sebastian! Ten minutes later."
+   ],
+   [
+    "N",
+    "So your memory isn't broken, the link just slipped. Comment below, what word have you been stuck on lately? And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "72_smelly_feet": {
+  "slot": "Mon 21 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "FOOT": "deep_panicky",
+   "NOSE": "posh_female"
+  },
+  "beats": [
+   [
+    "NOSE",
+    "Ugh! Who took their shoes off?"
+   ],
+   [
+    "FOOT",
+    "What? I've been in a boot all day!"
+   ],
+   [
+    "N",
+    "Smelly feet aren't really about the feet. They're about the tiny bacteria living on them."
+   ],
+   [
+    "N",
+    "Your feet have a huge number of sweat glands. Each foot has around a hundred and twenty five thousand of them, one of the highest numbers anywhere on your body."
+   ],
+   [
+    "N",
+    "That sweat on its own barely smells. But your skin is home to bacteria that feed on sweat and dead skin."
+   ],
+   [
+    "N",
+    "As they feed, they release smelly gases and acids. One of them has a cheesy smell, which is why feet and some cheeses can smell alike."
+   ],
+   [
+    "FOOT",
+    "So it's not me, it's my lodgers."
+   ],
+   [
+    "NOSE",
+    "Evict them, then!"
+   ],
+   [
+    "N",
+    "Shoes and boots make it worse. They trap warmth and sweat, which is perfect for bacteria to grow. And winter boots are often on for hours."
+   ],
+   [
+    "N",
+    "The fix is simple. Wash and fully dry your feet, especially between the toes. Change your socks every day. And give your shoes a day off to dry out."
+   ],
+   [
+    "FOOT",
+    "Fresh socks. Got it."
+   ],
+   [
+    "N",
+    "So your feet aren't dirty, they're just a busy home for bacteria. Comment below if someone in your house has the smelliest shoes. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "73_butterflies": {
+  "slot": "Tue 22 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "STOMACH": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "STOMACH",
+    "Big moment coming up and I feel all fluttery!"
+   ],
+   [
+    "N",
+    "Butterflies in your stomach before something big are real. But there are no actual butterflies. It's your brain talking to your gut."
+   ],
+   [
+    "N",
+    "When you're nervous or excited, your brain switches on your body's fight or flight mode. That's your built in alarm for danger."
+   ],
+   [
+    "BRAIN",
+    "Something big is happening. Everyone, get ready!"
+   ],
+   [
+    "N",
+    "In that mode, your body sends more blood to your muscles, heart and lungs, so you're ready to move."
+   ],
+   [
+    "N",
+    "And it takes some blood away from your stomach and gut, because digesting food can wait."
+   ],
+   [
+    "STOMACH",
+    "Hey! I was busy!"
+   ],
+   [
+    "N",
+    "Your gut also has its own huge network of nerves, millions of them, connected to your brain. So it picks up on stress fast."
+   ],
+   [
+    "N",
+    "That drop in blood flow, plus your gut muscles tensing and changing their rhythm, is what you feel as that fluttery, squeezy feeling."
+   ],
+   [
+    "BRAIN",
+    "It's just me getting you ready. You've got this."
+   ],
+   [
+    "N",
+    "Slow, deep breaths can help calm it down, because breathing slowly tells your body the danger is over."
+   ],
+   [
+    "N",
+    "So butterflies just mean your body is getting ready. When did you last get them? Tell me in the comments. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "74_dizzy_spinning": {
+  "slot": "Wed 23 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "EAR": "small_high",
+   "BRAIN": "brit_smug"
+  },
+  "beats": [
+   [
+    "EAR",
+    "Wheee! Okay, stop. Why is the room still spinning?"
+   ],
+   [
+    "N",
+    "You stop spinning, but the room keeps going. The reason is hiding deep inside your ears."
+   ],
+   [
+    "N",
+    "Your inner ear has three tiny loops filled with fluid. They're your balance sensors, and they tell your brain which way your head is turning."
+   ],
+   [
+    "N",
+    "Inside each loop are tiny hair cells. When you turn, the fluid lags behind and bends them, a bit like seaweed in a current."
+   ],
+   [
+    "EAR",
+    "Fluid's moving. We're turning!"
+   ],
+   [
+    "N",
+    "If you spin for a while, the fluid catches up and moves along with you. Then, when you suddenly stop, the fluid keeps swirling."
+   ],
+   [
+    "BRAIN",
+    "Ear says we're spinning. Eyes say we've stopped. Who do I believe?"
+   ],
+   [
+    "N",
+    "That mix up between your ears and your eyes is what makes you feel dizzy and wobbly. Your eyes may even flick side to side."
+   ],
+   [
+    "N",
+    "After a few seconds, the fluid settles and everything goes back to normal."
+   ],
+   [
+    "EAR",
+    "Then how do dancers spin without falling over?"
+   ],
+   [
+    "N",
+    "They use a trick called spotting. They keep their eyes on one spot, then whip their head round fast. That gives their balance system much less to get confused about."
+   ],
+   [
+    "N",
+    "So spinning just leaves your ear fluid swirling. Comment below if you can spin without getting dizzy. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "75_XMAS-EVE_long_wait": {
+  "slot": "Thu 24 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "CLOCK": "brit_smug",
+   "BRAIN": "small_high"
+  },
+  "beats": [
+   [
+    "BRAIN",
+    "Is it Christmas yet? How about now? Now?"
+   ],
+   [
+    "CLOCK",
+    "It's been four minutes."
+   ],
+   [
+    "N",
+    "Christmas Eve can feel like the longest day of the year. But the day isn't any longer. Your brain is just measuring time differently."
+   ],
+   [
+    "N",
+    "Your brain doesn't have a perfect clock. How long time feels depends a lot on what you're paying attention to."
+   ],
+   [
+    "N",
+    "When you're bored or waiting for something you really want, you keep checking the time. And the more you notice time, the slower it seems to go."
+   ],
+   [
+    "CLOCK",
+    "Every time you look at me, I slow down. Allegedly."
+   ],
+   [
+    "N",
+    "When you're busy and having fun, you stop noticing time, so it seems to fly by."
+   ],
+   [
+    "BRAIN",
+    "So waiting for presents makes the wait longer?"
+   ],
+   [
+    "N",
+    "Pretty much. Excitement makes you focus on what's coming next, so the minutes in between feel like they drag."
+   ],
+   [
+    "N",
+    "The fix is to keep busy. Play a game, watch a film, or help with dinner. You'll check the clock less, and time will seem to move faster."
+   ],
+   [
+    "BRAIN",
+    "Okay, I'll watch a film. Then is it Christmas?"
+   ],
+   [
+    "N",
+    "So Christmas Eve isn't longer, you're just watching the clock. Happy Christmas Eve! What are you doing to pass the time? Comment below. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ },
+ "76_XMAS-DAY_roast_smell": {
+  "slot": "Fri 25 Dec 14:30",
+  "cast": {
+   "N": "narrator",
+   "NOSE": "posh_female",
+   "STOMACH": "deep_panicky"
+  },
+  "beats": [
+   [
+    "NOSE",
+    "Oh, that smell! Roast potatoes, crispy and golden!"
+   ],
+   [
+    "STOMACH",
+    "Is it ready? Please tell me it's ready."
+   ],
+   [
+    "N",
+    "Why does a roast dinner smell so much better than the same food boiled? It's all thanks to something called the Maillard reaction."
+   ],
+   [
+    "N",
+    "When food gets really hot, above about a hundred and forty degrees Celsius, the sugars and proteins in it react with each other much faster."
+   ],
+   [
+    "N",
+    "That reaction makes the brown, crispy outside on roast potatoes, meat and even toast. And it creates hundreds of new flavour and smell molecules."
+   ],
+   [
+    "NOSE",
+    "Hundreds? No wonder I'm in heaven."
+   ],
+   [
+    "N",
+    "Boiled food barely does this, because boiling water can't get hotter than a hundred degrees. So boiled potatoes stay pale and much less tasty."
+   ],
+   [
+    "STOMACH",
+    "That explains a lot about school dinners."
+   ],
+   [
+    "N",
+    "And smell does more than make you happy. Just smelling good food can make your mouth water and your stomach start getting ready to digest."
+   ],
+   [
+    "N",
+    "That's why the smell drifting from the kitchen makes you feel even hungrier."
+   ],
+   [
+    "STOMACH",
+    "Exactly. I've been ready since this morning."
+   ],
+   [
+    "N",
+    "So that Christmas dinner smell is chemistry at work. Merry Christmas! What's your favourite part of the dinner? Comment below. And that's, sell splained! Follow for a new body fact every day."
+   ]
+  ]
+ }
+}
