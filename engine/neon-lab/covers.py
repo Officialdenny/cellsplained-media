@@ -62,6 +62,18 @@ COVERS = {
     "49_static_shock": ("WHY DO DOORKNOBS", "SHOCK YOU?", {"kind": "hand"}, "shock", "WINTER SCIENCE"),
     "50_cold_clumsy_fingers": ("WHY DO COLD FINGERS", "GO CLUMSY?", {"kind": "hand", "color": "blue"}, "worried", "WINTER SCIENCE"),
     "51_frosty_tingle": ("WHY DO COLD FINGERS", "BURN INDOORS?", {"kind": "hand", "color": "red"}, "shock", "WINTER SCIENCE"),
+    "77_BOXING-DAY_bloated": ("WHY DO YOU FEEL", "SO BLOATED?", {"kind": "stomach"}, "shock", "3 THINGS GOING ON"),
+    "78_why_eyebrows": ("WHY DO WE HAVE", "EYEBROWS?", {"kind": "blob", "color": "orange"}, "shock", "NOT JUST FOR LOOKS"),
+    "79_bruise_colours": ("WHY DO BRUISES", "CHANGE COLOUR?", {"kind": "blob", "color": "purple"}, "shock", "RED TO YELLOW"),
+    "80_why_blush": ("WHY DO WE", "BLUSH?", {"kind": "blob", "color": "pink"}, "shock", "THE MOST HUMAN THING"),
+    "81_fingerprints": ("WHY DO WE HAVE", "FINGERPRINTS?", {"kind": "hand"}, "shock", "EVEN TWINS DIFFER"),
+    "82_breathe_swallow": ("CAN YOU BREATHE", "AND SWALLOW?", {"kind": "blob", "color": "teal"}, "shock", "TRY IT NOW"),
+    "83_why_snore": ("WHY DO PEOPLE", "SNORE?", {"kind": "blob", "color": "purple"}, "sleepy", "IT'S NOT THE NOSE"),
+    "84_belly_button": ("WHAT IS YOUR", "BELLY BUTTON?", {"kind": "blob", "color": "orange"}, "shock", "YOUR FIRST SCAR"),
+    "85_chilli_hot": ("WHY DOES CHILLI", "FEEL HOT?", {"kind": "blob", "color": "red"}, "shock", "NOTHING IS BURNING"),
+    "86_eye_sleep": ("WHAT IS THE SLEEP", "IN YOUR EYES?", {"kind": "blob", "color": "yellow"}, "sleepy", "IT HAS A NAME"),
+    "87_nails_grow": ("WHY DO FINGERNAILS", "GROW FASTER?", {"kind": "hand"}, "shock", "2X FASTER THAN TOES"),
+    "88_NEWYEAR_exercise_feel_good": ("WHY DOES EXERCISE", "FEEL SO GOOD?", {"kind": "heart"}, "happy", "NEW YEAR, NEW YOU"),
 }
 
 
