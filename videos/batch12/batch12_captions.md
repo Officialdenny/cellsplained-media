@@ -76,3 +76,78 @@ One cut for every platform. Hashtags: YouTube 3–4, TikTok 5, Instagram max 5. 
 **Caption:** About 2 in 3 people get déjà vu. Your brain flags something as familiar, then can't find the memory. It's a glitch, not a prediction.
 **YouTube:** #dejavu #brain #shorts
 **TikTok / Instagram:** #dejavu #brain #psychology #science #didyouknow
+
+---
+# Batch 12, part 2 (144–155): voiced by Liam
+
+## 144 · Body Glitch #12: Eye floaters
+**YouTube title:** Those squiggles floating in your eyes, explained #shorts
+**Caption:** Floaters are tiny clumps of gel inside your eye casting shadows. Try looking at one, it runs away. (A sudden shower of new floaters or flashes? See an optician the same day.)
+**YouTube:** #eyes #bodyscience #shorts
+**TikTok / Instagram:** #eyes #bodyscience #science #didyouknow #humanbody
+
+## 145 · Body Glitch #13: Knee-jerk reflex
+**YouTube title:** Why your leg kicks when someone taps your knee #shorts
+**Caption:** The knee-jerk is a shortcut through your spine. Your brain only finds out after your leg has moved.
+**YouTube:** #reflex #bodyscience #shorts
+**TikTok / Instagram:** #reflex #bodyscience #science #didyouknow #humanbody
+
+## 146 · Body Glitch #14: Morning breath
+**YouTube title:** Why morning breath is so bad #shorts
+**Caption:** Less spit overnight means mouth bacteria get a feast, and they make gases that smell like rotten eggs. Everyone gets it.
+**YouTube:** #morningbreath #bodyscience #shorts
+**TikTok / Instagram:** #morningbreath #bodyscience #science #didyouknow #humanbody
+
+## 147 · Body Glitch #15: Rollercoaster stomach drop
+**YouTube title:** Why your stomach drops on a rollercoaster #shorts
+**Caption:** For a split second you're almost weightless, your organs shift and your inner ear panics. Your brain calls it falling.
+**YouTube:** #rollercoaster #bodyscience #shorts
+**TikTok / Instagram:** #rollercoaster #themepark #bodyscience #science #didyouknow
+
+## 148 · Body Glitch #16: Grey hair
+**YouTube title:** Grey hair is actually white #shorts
+**Caption:** Pigment cells at the root slowly run out, so new hairs grow with no colour. And no, plucking one won't make two grow back.
+**YouTube:** #greyhair #bodyscience #shorts
+**TikTok / Instagram:** #greyhair #hair #bodyscience #science #didyouknow
+
+## 149 · Body Glitch #17: White nail spots
+**YouTube title:** White spots on your nails don't mean low calcium #shorts
+**Caption:** Most are from tiny knocks to the nail base weeks earlier, and they grow out. Myth busted.
+**YouTube:** #nails #mythbusting #shorts
+**TikTok / Instagram:** #nails #mythbusting #bodyscience #science #didyouknow
+
+## 150 · Body Glitch #18: Sunburn peeling
+**YouTube title:** Why sunburnt skin peels #shorts
+**Caption:** Badly damaged skin cells self-destruct to lower cancer risk, then your body sheds them. Sunscreen means less to clean up.
+**YouTube:** #sunburn #skin #shorts
+**TikTok / Instagram:** #sunburn #skincare #bodyscience #science #didyouknow
+
+## 151 · Body Glitch #19: Wisdom teeth
+**YouTube title:** Why wisdom teeth cause so much trouble #shorts
+**Caption:** Our jaws got smaller, but the extra molars still turn up, often with nowhere to go.
+**YouTube:** #wisdomteeth #teeth #shorts
+**TikTok / Instagram:** #wisdomteeth #teeth #bodyscience #science #didyouknow
+
+## 152 · Body Glitch #20: Voice cracking
+**YouTube title:** Why your voice cracks #shorts
+**Caption:** Your voice box grows fast in puberty and your brain is still learning the new controls. Totally normal.
+**YouTube:** #voice #puberty #shorts
+**TikTok / Instagram:** #voice #bodyscience #science #didyouknow #humanbody
+
+## 153 · Body Glitch #21: Laughing till it hurts
+**YouTube title:** Why laughing makes your stomach ache #shorts
+**Caption:** Every laugh is your belly muscles squeezing air out. A long laughing fit is a surprise ab workout.
+**YouTube:** #laughing #bodyscience #shorts
+**TikTok / Instagram:** #laughing #bodyscience #science #didyouknow #humanbody
+
+## 154 · Animal Glitch #2: Flamingos
+**YouTube title:** Flamingos are born grey #shorts
+**Caption:** They turn pink from natural colours in the shrimp and algae they eat. Stop the diet and the pink fades.
+**YouTube:** #flamingo #animalfacts #shorts
+**TikTok / Instagram:** #flamingo #animalfacts #nature #science #didyouknow
+
+## 155 · Animal Glitch #3: Koala fingerprints
+**YouTube title:** Koalas have fingerprints almost like ours #shorts
+**Caption:** Even under a microscope they're hard to tell apart from human prints, and they evolved separately.
+**YouTube:** #koala #animalfacts #shorts
+**TikTok / Instagram:** #koala #animalfacts #nature #science #didyouknow
