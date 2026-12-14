@@ -34,6 +34,12 @@ One cut for every platform. Hashtags: YouTube 3–4, TikTok 5, Instagram max 5. 
 **YouTube:** #pinsandneedles #bodyscience #shorts
 **TikTok / Instagram:** #pinsandneedles #bodyscience #science #didyouknow #humanbody
 
+## 137 · Body Glitch #6: Yawns
+**YouTube title:** Why yawns are contagious (are you yawning yet?) #shorts
+**Caption:** Seeing, hearing or even reading about a yawn can set you off. Scientists still aren't sure why. Did this one get you?
+**YouTube:** #yawn #brain #shorts
+**TikTok / Instagram:** #yawn #brain #bodyscience #science #didyouknow
+
 ## 138 · Body Glitch #7: Wrinkly fingers
 **YouTube title:** Wrinkly bath fingers aren't caused by water #shorts
 **Caption:** Pruney fingers are your nervous system at work. If the nerves are damaged, the fingers don't wrinkle at all.
@@ -64,5 +70,9 @@ One cut for every platform. Hashtags: YouTube 3–4, TikTok 5, Instagram max 5. 
 **YouTube:** #octopus #animalfacts #shorts
 **TikTok / Instagram:** #octopus #animalfacts #ocean #science #didyouknow
 
----
-Pending: 137 (yawn) and 143 (déjà vu). Voices are made, but the files didn't download yet.
+
+## 143 · Body Glitch #11: Déjà vu
+**YouTube title:** What déjà vu really is #shorts
+**Caption:** About 2 in 3 people get déjà vu. Your brain flags something as familiar, then can't find the memory. It's a glitch, not a prediction.
+**YouTube:** #dejavu #brain #shorts
+**TikTok / Instagram:** #dejavu #brain #psychology #science #didyouknow
