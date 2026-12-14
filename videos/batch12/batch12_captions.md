@@ -106,7 +106,7 @@ One cut for every platform. Hashtags: YouTube 3–4, TikTok 5, Instagram max 5. 
 
 ## 148 · Body Glitch #16: Grey hair
 **YouTube title:** Grey hair is actually white #shorts
-**Caption:** Pigment cells at the root slowly run out, so new hairs grow with no colour. And no, plucking one won't make two grow back.
+**Caption:** Colour cells at the root slowly run out, so new hairs grow with no colour. And no, plucking one won't make two grow back.
 **YouTube:** #greyhair #bodyscience #shorts
 **TikTok / Instagram:** #greyhair #hair #bodyscience #science #didyouknow
 
@@ -124,7 +124,7 @@ One cut for every platform. Hashtags: YouTube 3–4, TikTok 5, Instagram max 5. 
 
 ## 151 · Body Glitch #19: Wisdom teeth
 **YouTube title:** Why wisdom teeth cause so much trouble #shorts
-**Caption:** Our jaws got smaller, but the extra molars still turn up, often with nowhere to go.
+**Caption:** Our jaws got smaller, but the extra back teeth still turn up, often with nowhere to go.
 **YouTube:** #wisdomteeth #teeth #shorts
 **TikTok / Instagram:** #wisdomteeth #teeth #bodyscience #science #didyouknow
 
